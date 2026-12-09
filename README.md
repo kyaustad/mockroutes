@@ -5,7 +5,7 @@ dependencies. Point any FieldRoutes integration at it instead of a real company 
 and develop without a real API key (which FieldRoutes only issues through a support ticket).
 
 It is built from FieldRoutes' own documentation (cached in `reference/`) and the behavior the
-Voyyance `ai-backend` sync jobs depended on in production, and it reproduces the API's quirks
+production `ai-backend` sync jobs depended on, and it reproduces the API's quirks
 on purpose: string-typed values, Pacific-time timestamps, `0000-00-00 00:00:00` dates,
 search/get limits, `ignoredParams`, negative `officeID` soft deletes, 401/403/429 semantics, and so on.
 
@@ -83,7 +83,7 @@ All fake. Created on every seed/reset. Manage them with `/_mock/keys`.
 ## FieldRoutes behavior reproduced
 
 Sources: [KB] = `reference/kb/*.md` (FieldRoutes Knowledge Base, API 10.6, Oct 2026),
-[Swagger] = `reference/swagger.json`, [ai-backend] = observed by the Voyyance sync jobs.
+[Swagger] = `reference/swagger.json`, [ai-backend] = observed by a production sync integration (`ai-backend`).
 Where ai-backend (last updated over a year ago) and the current docs disagree, **the docs win**
 and the difference is called out.
 
