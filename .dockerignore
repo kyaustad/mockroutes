@@ -1,0 +1,5 @@
+data/
+reference/kb/
+tests/
+*.sqlite*
+.git

@@ -1,0 +1,4814 @@
+{
+ "accessControl": {
+  "pk": "employeeID",
+  "idsKey": "accessControlIDs",
+  "getParam": "employeeIDs",
+  "plural": "accessControls",
+  "fields": {
+   "employeeID": "int",
+   "accessControlProfileID": "int",
+   "admin": "int",
+   "adminMessage": "int",
+   "editPreferences": "int",
+   "viewOwnRoutes": "int",
+   "viewOtherRoutes": "int",
+   "editOwnRoutes": "int",
+   "editOtherRoutes": "int",
+   "createRoutes": "int",
+   "deleteRoutes": "int",
+   "lockUnlockRoutes": "int",
+   "scheduleOnLockedRoutes": "int",
+   "scheduleOwn": "int",
+   "cancelOwn": "int",
+   "editOthers": "int",
+   "canUnlockAppointments": "int",
+   "intelligentRouting": "int",
+   "editMap": "int",
+   "viewProdValue": "int",
+   "useTechRoutesStructures": "int",
+   "viewUsers": "int",
+   "editUsers": "int",
+   "viewTechs": "int",
+   "editTechs": "int",
+   "viewSalesmen": "int",
+   "editSalesmen": "int",
+   "viewOwnTimeSheet": "int",
+   "viewOtherTimeSheet": "int",
+   "editOwnTimeSheet": "int",
+   "editOtherTimeSheet": "int",
+   "overrideTimeClockRestrictions": "int",
+   "canSpyOnReps": "int",
+   "editTeams": "int",
+   "viewEmployeeFinancialSettings": "int",
+   "editEmployeeFinancialSettings": "int",
+   "viewOwnTasks": "int",
+   "viewOtherTasks": "int",
+   "editOwnTasks": "int",
+   "editOtherTasks": "int",
+   "viewAlerts": "int",
+   "viewTransactions": "int",
+   "addCharge": "int",
+   "applyPayment": "int",
+   "editTransactions": "int",
+   "processRefunds": "int",
+   "deleteInvoice": "int",
+   "createCoupon": "int",
+   "invoiceNegativeItem": "int",
+   "closedMonthAppointmentCompletion": "int",
+   "createCustomers": "int",
+   "viewOwnCustomers": "int",
+   "viewOtherCustomers": "int",
+   "editOwnCustomers": "int",
+   "editOtherCustomers": "int",
+   "toggleCustomerStatus": "int",
+   "editCancellationDates": "int",
+   "toggleSubscriptionStatus": "int",
+   "viewOwnSubscriptions": "int",
+   "viewOtherSubscriptions": "int",
+   "editOwnSubscriptions": "int",
+   "editOtherSubscriptions": "int",
+   "accessSentricon": "int",
+   "editOwnSalesRep": "int",
+   "editOtherSalesRep": "int",
+   "viewLeaderBoardsAllOffices": "int",
+   "createCustomersFromMobile": "int",
+   "viewOwnLeads": "int",
+   "viewOtherLeads": "int",
+   "editOwnLeads": "int",
+   "editOtherLeads": "int",
+   "assignBillingAccount": "int",
+   "viewOwnBilling": "int",
+   "viewOtherBilling": "int",
+   "editOwnBilling": "int",
+   "editOtherBilling": "int",
+   "addOwnBilling": "int",
+   "addOtherBilling": "int",
+   "approveForms": "int",
+   "viewOwnInvoices": "int",
+   "viewOtherInvoices": "int",
+   "editTaxable": "int",
+   "hideCommercialPricing": "int",
+   "hideResidentialPricing": "int",
+   "ignoreMinInitial": "int",
+   "ignoreMinRecurring": "int",
+   "ignoreMinContractValue": "int",
+   "viewSalesmanReports": "int",
+   "viewDetailedSalesReports": "int",
+   "viewOfficeReports": "int",
+   "viewCustomReports": "int",
+   "viewCustomerReport": "int",
+   "viewDashboard": "int",
+   "salesroutesBaseballRevenue": "int",
+   "serviceNotificationApproval": "int",
+   "activeCustomersWidget": "int",
+   "subscriptionTypesWidget": "int",
+   "cancelReasonsWidget": "int",
+   "monthlyServicesWidget": "int",
+   "starRatingWidget": "int",
+   "collectionsWidget": "int",
+   "completionPercentageWidget": "int",
+   "regularStopsPerRouteWidget": "int",
+   "aPayCustomersWidget": "int",
+   "accountAgeWidget": "int",
+   "paymentBreakdownWidget": "int",
+   "averageRatesWidget": "int",
+   "averageContractValuesWidget": "int",
+   "customerAgeWidget": "int",
+   "customerSourcesWidget": "int",
+   "extraCardsWidget": "int",
+   "monthlyBillingWidget": "int",
+   "debitBalanceWidget": "int",
+   "revenueByServiceTypeWidget": "int",
+   "revenueByMonthWidget": "int",
+   "recurringAnnualRevenueWidget": "int",
+   "accessControlProfileName": "string",
+   "addUsers": "int",
+   "addTechs": "int",
+   "addSalesmen": "int",
+   "editExternalAppointmentNotes": "int",
+   "editCreditMemos": "int",
+   "editRedNotes": "int",
+   "editConveniencePayments": "int",
+   "viewDisbursementsReport": "int",
+   "viewArOversightReport": "int",
+   "viewAssignmentLayers": "int",
+   "editAnyBoundaryRegion": "int",
+   "editBoundaryRegionInManagedArea": "int",
+   "editAnyAssignmentRegion": "int",
+   "editAssignmentRegionInManagedArea": "int",
+   "viewReportingLayers": "int",
+   "editOwnReportingRegions": "int",
+   "editOtherReportingRegions": "int",
+   "viewDataLayers": "int",
+   "editOwnDataLayers": "int",
+   "editOtherDataLayers": "int",
+   "viewDoorKnockSystemLayer": "int",
+   "viewCustomerSystemLayer": "int",
+   "viewFeedback": "int",
+   "manualEquipmentScan": "int",
+   "mobileIgnoreMinContractLength": "int",
+   "viewTimer": "int",
+   "viewSalesFeed": "int",
+   "overrideCustomerRequirements": "int",
+   "viewBillingByServiceType": "int",
+   "viewPaymentsByServiceType": "int",
+   "viewForecastReport": "int",
+   "viewTechCollections": "int",
+   "viewSalesCollections": "int",
+   "viewAutoPayBalances": "int",
+   "runAutoPayBalances": "int",
+   "viewAccountsReceivable": "int",
+   "runAccountsReceivable": "int",
+   "viewAccountsWithCredits": "int",
+   "runAccountsWithCredits": "int",
+   "viewPaymentHistory": "int",
+   "actionOnPaymentHistory": "int",
+   "viewConsolidateInvoices": "int",
+   "actionOnConsolidateInvoices": "int",
+   "viewCollections": "int",
+   "actionOnCollections": "int",
+   "actionOnDisbursements": "int",
+   "viewStoredCards": "int",
+   "actionOnStoredCards": "int",
+   "viewPaymentBatches": "int",
+   "actionOnPaymentBatches": "int",
+   "viewPrepaymentBatches": "int",
+   "actionOnPrepaymentBatches": "int",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "search": [
+    "employeeID",
+    "accessControlProfileID",
+    "admin",
+    "adminMessage",
+    "editPreferences",
+    "viewOwnRoutes",
+    "viewOtherRoutes",
+    "editOwnRoutes",
+    "editOtherRoutes",
+    "createRoutes",
+    "deleteRoutes",
+    "lockUnlockRoutes",
+    "scheduleOnLockedRoutes",
+    "scheduleOwn",
+    "cancelOwn",
+    "editOthers",
+    "canUnlockAppointments",
+    "intelligentRouting",
+    "editMap",
+    "viewProdValue",
+    "useTechRoutesStructures",
+    "viewUsers",
+    "editUsers",
+    "viewTechs",
+    "editTechs",
+    "viewSalesmen",
+    "editSalesmen",
+    "viewOwnTimeSheet",
+    "viewOtherTimeSheet",
+    "editOwnTimeSheet",
+    "editOtherTimeSheet",
+    "overrideTimeClockRestrictions",
+    "canSpyOnReps",
+    "editTeams",
+    "viewEmployeeFinancialSettings",
+    "editEmployeeFinancialSettings",
+    "viewOwnTasks",
+    "viewOtherTasks",
+    "editOwnTasks",
+    "editOtherTasks",
+    "viewAlerts",
+    "viewTransactions",
+    "addCharge",
+    "applyPayment",
+    "editTransactions",
+    "processRefunds",
+    "deleteInvoice",
+    "createCoupon",
+    "invoiceNegativeItem",
+    "closedMonthAppointmentCompletion",
+    "createCustomers",
+    "viewOwnCustomers",
+    "viewOtherCustomers",
+    "editOwnCustomers",
+    "editOtherCustomers",
+    "toggleCustomerStatus",
+    "editCancellationDates",
+    "toggleSubscriptionStatus",
+    "viewOwnSubscriptions",
+    "viewOtherSubscriptions",
+    "editOwnSubscriptions",
+    "editOtherSubscriptions",
+    "accessSentricon",
+    "editOwnSalesRep",
+    "editOtherSalesRep",
+    "viewLeaderBoardsAllOffices",
+    "createCustomersFromMobile",
+    "viewOwnLeads",
+    "viewOtherLeads",
+    "editOwnLeads",
+    "editOtherLeads",
+    "assignBillingAccount",
+    "viewOwnBilling",
+    "viewOtherBilling",
+    "editOwnBilling",
+    "editOtherBilling",
+    "addOwnBilling",
+    "addOtherBilling",
+    "approveForms",
+    "viewOwnInvoices",
+    "viewOtherInvoices",
+    "editTaxable",
+    "hideCommercialPricing",
+    "hideResidentialPricing",
+    "ignoreMinInitial",
+    "ignoreMinRecurring",
+    "ignoreMinContractValue",
+    "viewSalesmanReports",
+    "viewDetailedSalesReports",
+    "viewOfficeReports",
+    "viewCustomReports",
+    "viewCustomerReport",
+    "viewDashboard",
+    "salesroutesBaseballRevenue",
+    "serviceNotificationApproval",
+    "activeCustomersWidget",
+    "subscriptionTypesWidget",
+    "cancelReasonsWidget",
+    "monthlyServicesWidget",
+    "starRatingWidget",
+    "collectionsWidget",
+    "completionPercentageWidget",
+    "regularStopsPerRouteWidget",
+    "aPayCustomersWidget",
+    "accountAgeWidget",
+    "paymentBreakdownWidget",
+    "averageRatesWidget",
+    "averageContractValuesWidget",
+    "customerAgeWidget",
+    "customerSourcesWidget",
+    "extraCardsWidget",
+    "monthlyBillingWidget",
+    "debitBalanceWidget",
+    "revenueByServiceTypeWidget",
+    "revenueByMonthWidget",
+    "recurringAnnualRevenueWidget",
+    "includeData",
+    "employeeIDs",
+    "accessControlProfileIDs",
+    "officeID",
+    "officeIDs"
+   ],
+   "get": [
+    "employeeIDs",
+    "employeeID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "access-controls-get",
+   "access-controls-search-list",
+   "access-controls"
+  ]
+ },
+ "additionalContact": {
+  "pk": "additionalContactID",
+  "idsKey": "additionalContactIDs",
+  "getParam": "additionalContactIDs",
+  "plural": "additionalContacts",
+  "fields": {
+   "additionalContactID": "int",
+   "additionalContactTypeID": "int",
+   "customerID": "int",
+   "fname": "string",
+   "lname": "string",
+   "companyName": "string",
+   "address": "string",
+   "city": "string",
+   "state": "string",
+   "zip": "string",
+   "phone": "string",
+   "phoneExt": "string",
+   "phone2": "string",
+   "phone2Ext": "string",
+   "email": "string",
+   "smsReminders": "int",
+   "phoneReminders": "int",
+   "emailReminders": "int",
+   "businessContactID": "int",
+   "visibility": "int",
+   "termiteReportID": "int",
+   "wdoOrderedBy": "int",
+   "wdoPartyOfInterest": "int",
+   "wdoReportSentTo": "int",
+   "wdoEmailOnly": "int",
+   "description": "string",
+   "addedBy": "int",
+   "editedBy": "int",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "create": [
+    "customerID",
+    "additionalContactTypeID",
+    "fname",
+    "lname",
+    "companyName",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "phone",
+    "phoneExt",
+    "phone2",
+    "phone2Ext",
+    "email",
+    "smsReminders",
+    "phoneReminders",
+    "emailReminders",
+    "businessContactID",
+    "addedBy"
+   ],
+   "get": [
+    "additionalContactID"
+   ],
+   "search": [
+    "additionalContactIDs",
+    "additionalContactID",
+    "officeIDs",
+    "officeID",
+    "customerID",
+    "termiteReportID",
+    "dateUpdated",
+    "dateCreated",
+    "includeData"
+   ],
+   "update": [
+    "additionalContactID",
+    "fname",
+    "lname",
+    "companyName",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "phone",
+    "phoneExt",
+    "phone2",
+    "phone2Ext",
+    "email",
+    "smsReminders",
+    "phoneReminders",
+    "emailReminders",
+    "additionalContactTypeID",
+    "businessContactID"
+   ]
+  },
+  "kbPages": [
+   "additional-contacts-create",
+   "additional-contacts-get",
+   "additional-contacts-search-list",
+   "additional-contacts-update",
+   "additional-contacts"
+  ]
+ },
+ "applicationMethod": {
+  "pk": "applicationMethodID",
+  "idsKey": "applicationMethodIDs",
+  "getParam": "applciationMethodIDs",
+  "plural": "applicationMethods",
+  "fields": {
+   "applicationMethodID": "int",
+   "officeID": "int",
+   "applicationMethod": "string",
+   "visible": "int",
+   "systemReserved": "int"
+  },
+  "actions": {
+   "search": [
+    "methodIDs",
+    "methodID",
+    "applicationMethodID",
+    "applicationMethodIDs",
+    "officeIDs",
+    "visible",
+    "includeData"
+   ],
+   "get": [
+    "applciationMethodIDs",
+    "applicationMethodID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "application-methods-get",
+   "application-methods-search-list",
+   "application-methods"
+  ]
+ },
+ "appliedPayment": {
+  "pk": "appliedPaymentID",
+  "idsKey": "appliedPaymentIDs",
+  "getParam": "appliedPaymentIDs",
+  "plural": "appliedPayments",
+  "fields": {
+   "appliedPaymentID": "int",
+   "officeID": "int",
+   "paymentID": "int",
+   "ticketID": "int",
+   "customerID": "int",
+   "dateApplied": "date",
+   "appliedBy": "int",
+   "appliedAmount": "decimal",
+   "taxCollected": "decimal",
+   "dateUpdated": "date"
+  },
+  "actions": {
+   "get": [
+    "appliedPaymentID"
+   ],
+   "search": [
+    "appliedPaymentID",
+    "appliedPaymentIDs",
+    "officeID",
+    "officeIDs",
+    "paymentID",
+    "paymentIDs",
+    "ticketID",
+    "ticketIDs",
+    "customerID",
+    "customerIDs",
+    "dateApplied",
+    "dateUpdated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "applied-payments-get",
+   "applied-payments-search-list",
+   "applied-payments"
+  ]
+ },
+ "appointment": {
+  "pk": "appointmentID",
+  "idsKey": "appointmentIDs",
+  "getParam": "appointmentIDs",
+  "plural": "appointments",
+  "fields": {
+   "appointmentID": "int",
+   "officeID": "int",
+   "customerID": "int",
+   "subscriptionID": "int",
+   "subscriptionRegionID": "int",
+   "routeID": "int",
+   "spotID": "int",
+   "date": "string",
+   "start": "string",
+   "end": "string",
+   "duration": "int",
+   "type": "int",
+   "dateAdded": "string",
+   "employeeID": "int",
+   "status": "int",
+   "statusText": "string",
+   "callAhead": "int",
+   "isInitial": "int",
+   "subscriptionPreferredTech": "int",
+   "completedBy": "int",
+   "servicedBy": "int",
+   "dateCompleted": "string",
+   "notes": "string",
+   "officeNotes": "string",
+   "timeIn": "string",
+   "timeOut": "string",
+   "checkIn": "string",
+   "checkOut": "string",
+   "windSpeed": "int",
+   "windDirection": "string",
+   "temperature": "int",
+   "amountCollected": "decimal",
+   "paymentMethod": "int",
+   "servicedInterior": "int",
+   "ticketID": "int",
+   "dateCancelled": "string",
+   "additionalTechs": "string",
+   "cancellationReason": "string",
+   "unitIDs": "int",
+   "targetPests": "int",
+   "appointmentNotes": "string",
+   "doInterior": "int",
+   "dateUpdated": "string",
+   "cancelledBy": "int",
+   "assignedTech": "int",
+   "latIn": "decimal",
+   "latOut": "decimal",
+   "longIn": "decimal",
+   "longOut": "decimal",
+   "sequence": "int",
+   "tempSpotID": "int",
+   "timeWindow": "string",
+   "signedByCustomer": "int",
+   "signedByTech": "int",
+   "cancellationReasonID": "int",
+   "rescheduleReasonID": "int",
+   "reserviceReasonID": "int",
+   "lockedBy": "int",
+   "originalAppointmentID": "int",
+   "productionValue": "decimal",
+   "isCustomProduction": "int",
+   "dueDate": "date",
+   "groupID": "int",
+   "welcomeCallStatus": "int",
+   "autoScheduled": "int",
+   "welcomeChecklistCompletion": "int",
+   "appointmentCancellationReason": "string",
+   "customFields": "array",
+   "commissionSplit": "array",
+   "genericFlagAssignment": "array"
+  },
+  "actions": {
+   "search": [
+    "officeID",
+    "officeIDs",
+    "appointmentIDs",
+    "status",
+    "customerIDs",
+    "subscriptionIDs",
+    "spotIDs",
+    "routeIDs",
+    "dateAdded",
+    "dateCompleted",
+    "date",
+    "serviceIDs",
+    "servicedBy",
+    "completedBy",
+    "dateAddedStart",
+    "dateAddedEnd",
+    "dateStart",
+    "dateEnd",
+    "dateCancelled",
+    "additionalTechs",
+    "salesAnchor",
+    "targetPests",
+    "dateUpdated",
+    "salesTeamID",
+    "cancelledBy",
+    "assignedTech",
+    "includeData",
+    "employeeIDs",
+    "originalAppointmentID",
+    "welcomeChecklistCompletionMin",
+    "welcomeChecklistCompletionMax"
+   ],
+   "get": [
+    "appointmentIDs",
+    "includeCancellationReason",
+    "includeTargetPests",
+    "includeCustomFields",
+    "includeCommissionSplit",
+    "includeGenericFlagAssignments"
+   ],
+   "[id]": [
+    "includeCancellationReason",
+    "includeTargetPests",
+    "includeCustomFields"
+   ],
+   "create": [
+    "customerID",
+    "type",
+    "start",
+    "end",
+    "duration",
+    "employeeID",
+    "notes",
+    "spotID",
+    "routeID",
+    "callAhead",
+    "subscriptionID",
+    "doInterior",
+    "targetPests",
+    "rejectOccupiedSpots",
+    "rejectFixedOccupiedSpots",
+    "reservation",
+    "bypassLockedRoute",
+    "servicedBy",
+    "assignedTech",
+    "sequence",
+    "completedBy",
+    "lock",
+    "lockedBy",
+    "groupID",
+    "bypassSchedulePermission"
+   ],
+   "update": [
+    "customerID",
+    "type",
+    "start",
+    "end",
+    "duration",
+    "employeeID",
+    "notes",
+    "spotID",
+    "routeID",
+    "callAhead",
+    "subscriptionID",
+    "doInterior",
+    "targetPests",
+    "rejectOccupiedSpots",
+    "rejectFixedOccupiedSpots",
+    "reservation",
+    "bypassLockedRoute",
+    "servicedBy",
+    "appointmentID",
+    "timeIn",
+    "timeOut",
+    "checkIn",
+    "checkOut",
+    "status",
+    "cancelledBy",
+    "windSpeed",
+    "windDirection",
+    "temperature"
+   ],
+   "cancel": [
+    "appointmentID",
+    "cancelReason",
+    "cancelledBy"
+   ],
+   "complete": [
+    "appointmentID",
+    "status",
+    "completionNotes",
+    "officeNotes",
+    "flagNotes",
+    "timeIn",
+    "timeOut",
+    "checkIn",
+    "checkOut",
+    "latIn",
+    "latOut",
+    "longIn",
+    "longOut",
+    "signature",
+    "techSignature",
+    "windSpeed",
+    "windDirection",
+    "servicedInterior",
+    "temperature",
+    "sprayRigID",
+    "paymentMethod",
+    "amountCollected",
+    "checkCollectedNumber",
+    "chemicals",
+    "employeeID",
+    "completedBy"
+   ],
+   "reschedule": [
+    "appointmentID",
+    "spotID",
+    "subscriptionID",
+    "type",
+    "start",
+    "end",
+    "duration",
+    "employeeID",
+    "notes",
+    "assignedTech",
+    "callAhead",
+    "doInterior",
+    "rescheduleReasonID",
+    "rescheduleReasonNotes",
+    "bypassLockedRoute",
+    "bypassSchedulePermission"
+   ]
+  },
+  "kbPages": [
+   "appointments-cancel",
+   "appointments-complete",
+   "appointments-create",
+   "appointments-get-data",
+   "appointments-reschedule",
+   "appointments-search-list",
+   "appointments-update",
+   "appointments"
+  ]
+ },
+ "appointmentCancellationReason": {
+  "pk": "appointmentCancellationReasonID",
+  "idsKey": "appointmentCancellationReasonIDs",
+  "getParam": "appointmentCancellationReasonIDs",
+  "plural": "appointmentCancellationReasons",
+  "fields": {
+   "appointmentCancellationReasonID": "int",
+   "cancellationReasonID": "int",
+   "officeID": "int",
+   "visible": "int",
+   "systemReserved": "int",
+   "reason": "string"
+  },
+  "actions": {
+   "get": [
+    "cancellationReasonID"
+   ],
+   "search": [
+    "cancellationReasonID",
+    "cancellationReasonIDs",
+    "officeID",
+    "officeIDs",
+    "visible",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "appointment-cancellation-reasons-get",
+   "appointment-cancellation-reasons-search-list",
+   "appointment-cancellation-reasons"
+  ]
+ },
+ "appointmentReminder": {
+  "pk": "reminderID",
+  "idsKey": "appointmentReminderIDs",
+  "getParam": "reminderIDs",
+  "plural": "appointmentReminders",
+  "fields": {
+   "reminderID": "int",
+   "officeID": "int",
+   "appointmentID": "int",
+   "text": "string",
+   "dateSent": "string",
+   "emailSent": "string",
+   "voiceSent": "string",
+   "status": "int",
+   "response": "string",
+   "responseTime": "string",
+   "sendTo": "string",
+   "emailAddress": "string",
+   "voiceNumber": "string",
+   "dateUpdated": "string"
+  },
+  "actions": {
+   "search": [
+    "reminderID",
+    "reminderIDs",
+    "appointmentReminderIDs",
+    "officeIDs",
+    "appointmentID",
+    "text",
+    "dateSent",
+    "emailSent",
+    "voiceSent",
+    "status",
+    "response",
+    "responseTime",
+    "sendTo",
+    "emailAddress",
+    "voiceNumber",
+    "dateUpdated",
+    "includeData"
+   ],
+   "get": [
+    "reminderIDs",
+    "appointmentReminderIDs"
+   ],
+   "[id]": [],
+   "create": [
+    "appointmentID",
+    "text",
+    "dateSent",
+    "emailSent",
+    "voiceSent",
+    "status",
+    "response",
+    "responseTime",
+    "sendTo",
+    "emailAddress",
+    "voiceNumber"
+   ],
+   "update": [
+    "appointmentID",
+    "text",
+    "dateSent",
+    "emailSent",
+    "voiceSent",
+    "status",
+    "response",
+    "responseTime",
+    "sendTo",
+    "emailAddress",
+    "voiceNumber",
+    "reminderID"
+   ]
+  },
+  "kbPages": [
+   "appointment-reminders-create",
+   "appointment-reminders-get",
+   "appointment-reminders-search-list",
+   "appointment-reminders-update",
+   "appointment-reminders"
+  ]
+ },
+ "appointmentRescheduleReason": {
+  "pk": "appointmentRescheduleReasonID",
+  "idsKey": "appointmentRescheduleReasonIDs",
+  "getParam": "appointmentRescheduleReasonIDs",
+  "plural": "appointmentRescheduleReasons",
+  "fields": {
+   "appointmentRescheduleReasonID": "int",
+   "rescheduleReasonID": "int",
+   "officeID": "int",
+   "visible": "int",
+   "systemReserved": "int",
+   "reason": "string"
+  },
+  "actions": {
+   "get": [
+    "rescheduleReasonID"
+   ],
+   "search": [
+    "rescheduleReasonID",
+    "rescheduleReasonIDs",
+    "officeID",
+    "officeIDs",
+    "visible",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "appointment-reschedule-reasons-get",
+   "appointment-reschedule-reasons-search-list",
+   "appointment-reschedule-reasons"
+  ]
+ },
+ "bundleSubscription": {
+  "pk": "bundleSubscriptionID",
+  "idsKey": "bundleSubscriptionIDs",
+  "getParam": "bundleSubscriptionIDs",
+  "plural": "bundleSubscriptions",
+  "fields": {
+   "bundleSubscriptionID": "int",
+   "serviceBundleTemplateID": "int",
+   "subscriptionID": "int",
+   "parentBundleID": "int",
+   "isBundleBilling": "int",
+   "dateCreated": "datetime",
+   "createdBy": "int",
+   "dateUpdated": "datetime",
+   "updatedBy": "int",
+   "templateName": "string",
+   "isRemoveServicesEnabled": "int",
+   "isAdditionalServicesEnabled": "int",
+   "isSignatureRequired": "int",
+   "customerID": "int",
+   "officeID": "int",
+   "subscriptionActive": "int"
+  },
+  "actions": {
+   "create": [
+    "subscriptionID",
+    "serviceBundleTemplateID",
+    "parentBundleID",
+    "isBundleBilling"
+   ],
+   "delete": [
+    "bundleSubscriptionID"
+   ],
+   "get": [],
+   "search": [
+    "isBundleBilling",
+    "dateCreated",
+    "dateCreatedStart",
+    "dateCreatedEnd",
+    "dateUpdated",
+    "dateUpdatedStart",
+    "dateUpdatedEnd",
+    "includeData"
+   ],
+   "update": [
+    "bundleSubscriptionID",
+    "serviceBundleTemplateID",
+    "parentBundleID",
+    "isBundleBilling"
+   ]
+  },
+  "kbPages": [
+   "bundle-subscriptions-create",
+   "bundle-subscriptions-delete",
+   "bundle-subscriptions-get",
+   "bundle-subscriptions-search-list",
+   "bundle-subscriptions-update",
+   "bundle-subscriptions"
+  ]
+ },
+ "cancellationReason": {
+  "pk": "reasonID",
+  "idsKey": "cancellationReasonIDs",
+  "getParam": "reasonIDs",
+  "plural": "cancellationReasons",
+  "fields": {
+   "reasonID": "int",
+   "officeID": "int",
+   "visible": "int",
+   "systemReserved": "int",
+   "reason": "string"
+  },
+  "actions": {
+   "search": [
+    "reasonIDs",
+    "reasonID",
+    "officeIDs",
+    "officeID",
+    "visible",
+    "systemReserved",
+    "includeData"
+   ],
+   "get": [
+    "reasonIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "cancellation-reasons-get",
+   "cancellation-reasons-search-list",
+   "cancellation-reasons"
+  ]
+ },
+ "changelog": {
+  "pk": "changeID",
+  "idsKey": "changelogIDs",
+  "getParam": "changeIDs",
+  "plural": "changelogs",
+  "fields": {
+   "changeID": "int",
+   "classID": "int",
+   "class": "string",
+   "dateChanged": "string",
+   "employeeID": "int",
+   "notes": "string",
+   "referenceID": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "classID",
+    "referenceID",
+    "dateChanged",
+    "changeIDs",
+    "changelogIDs",
+    "includeData",
+    "employeeIDs",
+    "dateChangedStart",
+    "dateChangedEnd"
+   ],
+   "get": [
+    "changeIDs",
+    "changelogIDs",
+    "dataLink"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "changelogs-get",
+   "changelogs-search-list",
+   "changelogs"
+  ]
+ },
+ "chargeback": {
+  "pk": "chargebackID",
+  "idsKey": "chargebackIDs",
+  "getParam": "chargebackIDs",
+  "plural": "chargebacks",
+  "fields": {
+   "chargebackID": "int",
+   "gatewayChargebackID": "int",
+   "officeID": "int",
+   "dateCreated": "date",
+   "dateUpdated": "date",
+   "chargebackAmount": "decimal",
+   "chargebackReasonCode": "string",
+   "paymentID": "int",
+   "gatewayBillingName": "int"
+  },
+  "actions": {
+   "get": [
+    "gatewayChargebackIDs"
+   ],
+   "search": [
+    "gatewayChargebackIDs",
+    "gatewayChargebackID",
+    "officeIDs",
+    "dateCreated",
+    "dateUpdated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "chargebacks-get",
+   "chargebacks-search-list",
+   "chargebacks"
+  ]
+ },
+ "chemical": {
+  "pk": "chemicalID",
+  "idsKey": "chemicalIDs",
+  "getParam": "chemicalIDs",
+  "plural": "chemicals",
+  "fields": {
+   "chemicalID": "int",
+   "name": "string",
+   "manufacturer": "string",
+   "label": "string",
+   "ingredient1": "string",
+   "ingredient2": "string",
+   "ingredient3": "string",
+   "percent1": "decimal",
+   "percent2": "decimal",
+   "percent3": "decimal",
+   "epaNumber": "string",
+   "image": "string",
+   "description": "string",
+   "defaultDilution": "decimal",
+   "concentratedUnit": "string",
+   "dilutedUnit": "string",
+   "inventoryUnit": "string",
+   "applicationRate": "string",
+   "links": "string",
+   "msdsLink": "string",
+   "measurementType": "int",
+   "visible": "int",
+   "defaultApplicationMethod": "int",
+   "officeID": "int",
+   "isBait": "int",
+   "sentriconBaitTypeID": "int",
+   "labelLink": "string",
+   "mixRatioNumerator": "decimal",
+   "mixRatioNumeratorUnit": "string",
+   "mixRatioDenominator": "decimal",
+   "mixRatioDenominatorUnit": "string",
+   "activeIngredientRate": "decimal",
+   "type": "int",
+   "availableToTermite": "int",
+   "pestControlCode": "int",
+   "targetIssues": "array",
+   "activeIngredients": "array"
+  },
+  "actions": {
+   "search": [
+    "chemicalIDs",
+    "officeIDs",
+    "name",
+    "includeData",
+    "visible"
+   ],
+   "get": [
+    "chemicalIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "chemicals-get",
+   "chemicals-search-list",
+   "chemicals"
+  ]
+ },
+ "chemicalUse": {
+  "pk": "chemicalUseID",
+  "idsKey": "chemicalUseIDs",
+  "getParam": "chemicalUseIDs",
+  "plural": "chemicalUses",
+  "fields": {
+   "chemicalUseID": "int",
+   "chemicalID": "int",
+   "officeID": "int",
+   "appointmentID": "int",
+   "customerID": "int",
+   "dateCreated": "string",
+   "createdBy": "string",
+   "serviceID": "int",
+   "dilution": "decimal",
+   "dosage": "decimal",
+   "amount": "decimal",
+   "concentratedAmount": "decimal",
+   "concentratedUnit": "string",
+   "unit": "string",
+   "targetInsects": "string",
+   "locationsTreated": "string",
+   "applicationMethod": "int",
+   "squareFoot": "int",
+   "structureID": "int",
+   "mixRatioNumerator": "decimal",
+   "mixRatioNumeratorUnit": "string",
+   "mixRatioDenominator": "decimal",
+   "mixRatioDenominatorUnit": "string",
+   "activeIngredientRate": "decimal",
+   "epaLot": "string",
+   "pestControlCode": "int",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "search": [
+    "chemicalUseIDs",
+    "chemicalUseID",
+    "officeIDs",
+    "chemicalID",
+    "appointmentID",
+    "customerID",
+    "dateCreated",
+    "createdBy",
+    "serviceID",
+    "includeData",
+    "dateUpdated"
+   ],
+   "get": [
+    "chemicalUseIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "chemical-uses-get",
+   "chemical-uses-search-list",
+   "chemical-uses"
+  ]
+ },
+ "collectionStage": {
+  "pk": "collectionStageID",
+  "idsKey": "collectionStageIDs",
+  "getParam": "collectionStageIDs",
+  "plural": "collectionStages",
+  "fields": {
+   "collectionStageID": "int",
+   "stageID": "int",
+   "officeID": "int",
+   "description": "string",
+   "sequence": "int",
+   "visible": "int"
+  },
+  "actions": {
+   "get": [
+    "stageID"
+   ],
+   "search": [
+    "stageIDs",
+    "officeID",
+    "includeData"
+   ],
+   "update": [
+    "stageID",
+    "description",
+    "sequence",
+    "visible"
+   ]
+  },
+  "kbPages": [
+   "collection-stages-get-getdata",
+   "collection-stages-search-list",
+   "collection-stages-update",
+   "collection-stages"
+  ]
+ },
+ "compassCustomer": {
+  "pk": "compassCustomerID",
+  "idsKey": "compassCustomerIDs",
+  "getParam": "compassCustomerIDs",
+  "plural": "compassCustomers",
+  "fields": {
+   "compassCustomerID": "int",
+   "customerID": "int",
+   "officeID": "int",
+   "name": "string",
+   "dateAdded": "string",
+   "serviceType": "string",
+   "contractValue": "decimal",
+   "leadSource": "string"
+  },
+  "actions": {
+   "get": [
+    "customerIDs",
+    "dataLink"
+   ],
+   "search": [
+    "officeIDs",
+    "customerIDs",
+    "dateAdded",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "compass-customers-get",
+   "compass-customers-search-list",
+   "compass-customers"
+  ]
+ },
+ "condition": {
+  "pk": "conditionID",
+  "idsKey": "conditionIDs",
+  "getParam": "conditionIDs",
+  "plural": "conditions",
+  "fields": {
+   "conditionID": "int",
+   "customerID": "int",
+   "structureID": "int",
+   "structure": "string",
+   "locationID": "int",
+   "conditionTypeID": "int",
+   "conditionType": "string",
+   "appointmentAdded": "int",
+   "appointmentResolved": "int",
+   "description": "string",
+   "details": "string",
+   "severity": "int",
+   "recommendation": "string",
+   "correctiveAction": "string",
+   "responsibleParty": "int",
+   "note": "string",
+   "dateFound": "datetime",
+   "dateResolved": "datetime",
+   "resolved": "int",
+   "createdBy": "int",
+   "dateCreated": "datetime",
+   "updatedBy": "int",
+   "lastUpdated": "datetime",
+   "recommendedServices": "array"
+  },
+  "actions": {
+   "createImage": [],
+   "createEncodedImage": [],
+   "create": [
+    "customerID",
+    "description",
+    "appointmentAdded",
+    "conditionTypeID",
+    "structureID",
+    "locationID",
+    "severity",
+    "recommendation",
+    "responsibleParty",
+    "details",
+    "correctiveAction",
+    "note",
+    "conditionTemplateID"
+   ],
+   "delete": [
+    "conditionID"
+   ],
+   "get": [
+    "conditionID",
+    "includeRecommendedServices"
+   ],
+   "getRecommendedServices": [],
+   "createRecommendedService": [],
+   "deleteRecommendedService": [],
+   "search": [
+    "conditionIDs",
+    "officeIDs",
+    "customerIDs",
+    "structureIDs",
+    "conditionTypeIDs",
+    "resolved",
+    "severity",
+    "responsibleParty",
+    "dateFoundStart",
+    "dateFoundEnd",
+    "dateResolvedStart",
+    "dateResolvedEnd",
+    "appointmentAdded",
+    "includeData",
+    "includeRecommendedServices"
+   ],
+   "unresolve": [
+    "conditionID"
+   ],
+   "update": [
+    "conditionID",
+    "conditionTypeID",
+    "description",
+    "structureID",
+    "locationID",
+    "severity",
+    "recommendation",
+    "responsibleParty",
+    "details",
+    "correctiveAction",
+    "note",
+    "resolved"
+   ]
+  },
+  "kbPages": [
+   "conditions-condition-images",
+   "conditions-create",
+   "conditions-delete",
+   "conditions-get",
+   "conditions-recommended-services",
+   "conditions-search-list",
+   "conditions-unresolve",
+   "conditions-update",
+   "conditions"
+  ]
+ },
+ "contactType": {
+  "pk": "contactTypeID",
+  "idsKey": "contactTypeIDs",
+  "getParam": "contactTypeIDs",
+  "plural": "contactTypes",
+  "fields": {
+   "contactTypeID": "int",
+   "contactType": "string",
+   "officeID": "int",
+   "systemNote": "int",
+   "visible": "int",
+   "contactTypeCategories": "array"
+  },
+  "actions": {
+   "create": [
+    "contactType",
+    "officeID",
+    "visible",
+    "categoryIDs"
+   ],
+   "get": [
+    "contactTypeID"
+   ],
+   "search": [
+    "contactTypeIDs",
+    "contactType",
+    "officeIDs",
+    "visible",
+    "includeData"
+   ],
+   "update": [
+    "contactTypeID",
+    "contactType",
+    "officeID",
+    "visible",
+    "categoryIDs"
+   ]
+  },
+  "kbPages": [
+   "contact-types-create",
+   "contact-types-get",
+   "contact-types-search-list",
+   "contact-types-update",
+   "contact-types"
+  ]
+ },
+ "contract": {
+  "pk": "contractID",
+  "idsKey": "contractIDs",
+  "getParam": "contractIDs",
+  "plural": "contracts",
+  "fields": {
+   "contractIDs": "int",
+   "contractID": "int",
+   "customerIDs": "int",
+   "subscriptionIDs": "int",
+   "dateSigned": "string",
+   "dateAdded": "string",
+   "documentState": "int",
+   "description": "string",
+   "dateUpdated": "datetime",
+   "documentLink": "string"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "contractIDs",
+    "customerIDs",
+    "subscriptionIDs",
+    "dateSigned",
+    "dateAdded",
+    "includeData",
+    "dateUpdated"
+   ],
+   "get": [
+    "contractIDs",
+    "includeDocumentLink"
+   ],
+   "[id]": [
+    "includeDocumentLink"
+   ],
+   "create": [
+    "subscriptionID",
+    "subscriptionLink",
+    "emailCustomer",
+    "dateSigned",
+    "base64EncodedFile",
+    "notifyCustomerOnSignedAgreement",
+    "employeeID"
+   ],
+   "delete": [
+    "contractID"
+   ],
+   "update": [
+    "contractID",
+    "description",
+    "subscriptionID",
+    "subscriptionLink",
+    "emailCustomer",
+    "notifyCustomerOnSignedAgreement",
+    "base64EncodedFile",
+    "dateSigned",
+    "employeeID"
+   ]
+  },
+  "kbPages": [
+   "contracts-create",
+   "contracts-delete",
+   "contracts-get-data",
+   "contracts-search-list",
+   "contracts-update",
+   "contracts"
+  ]
+ },
+ "customer": {
+  "pk": "customerID",
+  "idsKey": "customerIDs",
+  "getParam": "customerIDs",
+  "plural": "customers",
+  "fields": {
+   "customerID": "int",
+   "billToAccountID": "int",
+   "officeID": "int",
+   "fname": "string",
+   "lname": "string",
+   "companyName": "string",
+   "spouse": "string",
+   "commercialAccount": "int",
+   "status": "int",
+   "statusText": "string",
+   "email": "string",
+   "phone1": "string",
+   "ext1": "string",
+   "phone2": "string",
+   "ext2": "string",
+   "address": "string",
+   "city": "string",
+   "state": "string",
+   "zip": "string",
+   "billingCompanyName": "string",
+   "billingFName": "string",
+   "billingLName": "string",
+   "billingCountryID": "string",
+   "billingAddress": "string",
+   "billingCity": "string",
+   "billingState": "string",
+   "billingZip": "string",
+   "billingPhone": "string",
+   "billingEmail": "string",
+   "lat": "decimal",
+   "lng": "decimal",
+   "squareFeet": "int",
+   "addedByID": "int",
+   "dateAdded": "string",
+   "dateCancelled": "string",
+   "dateUpdated": "string",
+   "sourceID": "int",
+   "source": "string",
+   "aPay": "string",
+   "preferredTechID": "int",
+   "paidInFull": "int",
+   "subscriptionIDs": "int",
+   "balance": "decimal",
+   "balanceAge": "int",
+   "responsibleBalance": "decimal",
+   "responsibleBalanceAge": "int",
+   "customerLink": "string",
+   "masterAccount": "string",
+   "preferredBillingDate": "int",
+   "paymentHoldDate": "string",
+   "mostRecentCreditCardLastFour": "string",
+   "mostRecentCreditCardExpirationDate": "string",
+   "appointmentIDs": "int",
+   "ticketIDs": "int",
+   "paymentIDs": "int",
+   "subscriptions": "array",
+   "unitIDs": "int",
+   "regionID": "int",
+   "mapCode": "string",
+   "mapPage": "string",
+   "specialScheduling": "string",
+   "taxRate": "decimal",
+   "smsReminders": "int",
+   "phoneReminders": "int",
+   "emailReminders": "int",
+   "customerSource": "string",
+   "customerSourceID": "string",
+   "maxMonthlyCharge": "decimal",
+   "county": "string",
+   "useStructures": "int",
+   "isMultiUnit": "int",
+   "autoPayPaymentProfileID": "int",
+   "divisionID": "int",
+   "lotSize": "int",
+   "agingDate": "date",
+   "responsibleAgingDate": "date",
+   "stateTax": "decimal",
+   "cityTax": "decimal",
+   "countyTax": "decimal",
+   "districtTax": "decimal",
+   "districtTax1": "decimal",
+   "districtCode1": "decimal",
+   "customTax": "decimal",
+   "zipTaxID": "int",
+   "customerSubSourceID": "int",
+   "customerSubSource": "string",
+   "notes": "string",
+   "isSMSOptedOut": "int",
+   "customerNumber": "string",
+   "subPropertyTypeID": "int",
+   "subPropertyType": "string",
+   "salesmanAPay": "int",
+   "purpleDragon": "int",
+   "termiteMonitoring": "int",
+   "pendingCancel": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "active",
+    "customerIDs",
+    "dateAdded",
+    "dateCancelled",
+    "dateUpdated",
+    "aPay",
+    "lname",
+    "fname",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "dateUpdatedStart",
+    "dateUpdatedEnd",
+    "dateAddedStart",
+    "dateAddedEnd",
+    "masterAccount",
+    "balanceAge",
+    "agingDate",
+    "responsibleBalanceAge",
+    "responsibleAgingDate",
+    "phone",
+    "phone1",
+    "phone2",
+    "additionalPhone",
+    "billingPhone",
+    "companyName",
+    "customerLink",
+    "regionID",
+    "email",
+    "employeeID",
+    "addedByID",
+    "autoPayPaymentProfileID",
+    "includeData",
+    "balance",
+    "responsibleBalance",
+    "authenticationKey",
+    "authenticationToken"
+   ],
+   "get": [
+    "customerIDs",
+    "includeCancellationReason",
+    "includeSubscriptions",
+    "includeCustomerFlag",
+    "includeAdditionalContacts",
+    "includePortalLogin"
+   ],
+   "[id]": [
+    "includeCancellationReason",
+    "includeSubscriptions",
+    "includeCustomerFlag",
+    "includeAdditionalContacts",
+    "includePortalLogin"
+   ],
+   "createPaymentProfile": [
+    "customerID",
+    "CreditCardToken",
+    "CreditCardTokenID"
+   ],
+   "updatePaymentProfile": [
+    "customerID",
+    "billingName",
+    "billingAddress1",
+    "billingCity",
+    "billingState",
+    "billingZip",
+    "billingCountryID"
+   ],
+   "create": [
+    "billToAccountID",
+    "fname",
+    "lname",
+    "spouse",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "mapCode",
+    "squareFeet",
+    "phone1",
+    "phone2",
+    "ext1",
+    "ext2",
+    "aPay",
+    "maxMonthlyCharge",
+    "paidInFull",
+    "preferredPayment",
+    "status",
+    "lat",
+    "lng",
+    "employeeID",
+    "notes",
+    "termiteMonitoring",
+    "customerLink",
+    "taxRate",
+    "stateTax",
+    "cityTax",
+    "countyTax",
+    "districtTax",
+    "customTax",
+    "customCode",
+    "cityCode",
+    "countyCode",
+    "districtCode",
+    "zipCityCounty",
+    "smsReminders",
+    "phoneReminders",
+    "emailReminders",
+    "preferredTech",
+    "preferredBillingDate",
+    "countyID",
+    "county",
+    "countryID",
+    "dateCancelled",
+    "specialScheduling",
+    "regionID",
+    "salesmanAPay",
+    "masterAccount",
+    "billTo",
+    "commercialAccount",
+    "companyName",
+    "email",
+    "sourceID",
+    "divisionID",
+    "billingFName",
+    "billingLName",
+    "billingCountryID",
+    "billingAddress",
+    "billingCity",
+    "billingState",
+    "billingZip",
+    "billingPhone",
+    "billingEmail",
+    "billingCompanyName",
+    "billingPhoneExt",
+    "billingPhone2",
+    "billingPhone2Ext",
+    "billingBusinessContactID",
+    "lotSize",
+    "subSourceID",
+    "customerNumber",
+    "subPropertyTypeID",
+    "purpleDragon",
+    "overrideTax",
+    "systemTaxOverride"
+   ],
+   "update": [
+    "billToAccountID",
+    "fname",
+    "lname",
+    "spouse",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "mapCode",
+    "squareFeet",
+    "phone1",
+    "phone2",
+    "ext1",
+    "ext2",
+    "aPay",
+    "maxMonthlyCharge",
+    "paidInFull",
+    "preferredPayment",
+    "status",
+    "lat",
+    "lng",
+    "employeeID",
+    "notes",
+    "termiteMonitoring",
+    "customerLink",
+    "taxRate",
+    "stateTax",
+    "cityTax",
+    "countyTax",
+    "districtTax",
+    "customTax",
+    "customCode",
+    "cityCode",
+    "countyCode",
+    "districtCode",
+    "zipCityCounty",
+    "smsReminders",
+    "phoneReminders",
+    "emailReminders",
+    "preferredTech",
+    "preferredBillingDate",
+    "countyID",
+    "county",
+    "countryID",
+    "dateCancelled",
+    "specialScheduling",
+    "regionID",
+    "salesmanAPay",
+    "masterAccount",
+    "billTo",
+    "commercialAccount",
+    "companyName",
+    "email",
+    "sourceID",
+    "divisionID",
+    "billingFName",
+    "billingLName",
+    "billingCountryID",
+    "billingAddress",
+    "billingCity",
+    "billingState",
+    "billingZip",
+    "billingPhone",
+    "billingEmail",
+    "billingCompanyName",
+    "billingPhoneExt",
+    "billingPhone2",
+    "billingPhone2Ext",
+    "billingBusinessContactID",
+    "customerID"
+   ]
+  },
+  "kbPages": [
+   "customers-create-payment-profile",
+   "customers-create",
+   "customers-get-data",
+   "customers-search-list",
+   "customers-update-payment-profile",
+   "customers-update",
+   "customers",
+   "fieldroutes-api-overview",
+   "things-to-know-before-using-the-api"
+  ]
+ },
+ "customerFlag": {
+  "pk": "customerID",
+  "idsKey": "customerFlagIDs",
+  "getParam": "customerIDs",
+  "plural": "customerFlags",
+  "fields": {
+   "customerID": "int",
+   "flag": "string",
+   "flagValue": "string"
+  },
+  "actions": {
+   "search": [
+    "customerIDs",
+    "customerFlags",
+    "includeData"
+   ],
+   "get": [
+    "customerIDs",
+    "limitCustomerFlags",
+    "dataLink"
+   ],
+   "[id]": [
+    "limitCustomerFlags"
+   ],
+   "update": [
+    "customerID",
+    "paidInFull",
+    "termiteMonitoring",
+    "purpleDragon",
+    "salesmanAPay",
+    "prefersPaper",
+    "pendingCancel",
+    "pendingCancelReasonID",
+    "pendingCancelNotes"
+   ]
+  },
+  "kbPages": [
+   "customer-flag-get-getdata",
+   "customer-flag-search-list",
+   "customer-flag-update",
+   "customer-flag"
+  ]
+ },
+ "customerSource": {
+  "pk": "customerSourceID",
+  "idsKey": "customerSourceIDs",
+  "getParam": "customerSourceIDs",
+  "plural": "customerSources",
+  "fields": {
+   "customerSourceID": "int",
+   "sourceID": "int",
+   "officeID": "int",
+   "source": "string",
+   "salesRoutesDefault": "int",
+   "visible": "string",
+   "dealsSource": "int",
+   "systemReserved": "int",
+   "subSourceRequired": "int",
+   "subsources": "array",
+   "subsourceID": "int",
+   "subsource": "string"
+  },
+  "actions": {
+   "get": [],
+   "search": [
+    "sourceID",
+    "customerSourceID",
+    "officeID",
+    "source",
+    "salesRoutesDefault",
+    "visible",
+    "systemReserved",
+    "subSourceRequired",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "customer-sources-get-getdata",
+   "customer-sources-search-list",
+   "customer-sources"
+  ]
+ },
+ "dataLink": {
+  "pk": "dataLinkID",
+  "idsKey": "dataLinkIDs",
+  "getParam": "dataLinkIDs",
+  "plural": "dataLinks",
+  "fields": {
+   "dataLinkID": "int",
+   "officeID": "int",
+   "dataLinkAlias": "string",
+   "dataLinkType": "string",
+   "dataLinkKey": "int",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "create": [
+    "dataLinkType",
+    "dataLinkKey",
+    "dataLinkAlias",
+    "officeID",
+    "dataLink",
+    "dataLinkID",
+    "dateUpdated",
+    "includeData"
+   ],
+   "delete": [
+    "dataLinkID",
+    "dataLinkType",
+    "dataLinkKey",
+    "dataLinkAlias"
+   ],
+   "get": [
+    "dataLinkID"
+   ],
+   "search": [
+    "dataLinkID",
+    "dataLinkIDs",
+    "officeID",
+    "officeIDs",
+    "dataLinkKey",
+    "dataLinkAlias",
+    "dataLinkType",
+    "dateUpdated",
+    "includeData"
+   ],
+   "update": [
+    "dataLinkID",
+    "dataLinkType",
+    "dataLinkKey",
+    "dataLinkAlias",
+    "officeID"
+   ]
+  },
+  "kbPages": [
+   "data-links-create",
+   "data-links-delete",
+   "data-links-get",
+   "data-links-search-list",
+   "data-links-update",
+   "data-links",
+   "using-datalink"
+  ]
+ },
+ "diagram": {
+  "pk": "diagramID",
+  "idsKey": "diagramIDs",
+  "getParam": "diagramIDs",
+  "plural": "diagrams",
+  "fields": {
+   "diagramID": "int",
+   "diagram": "int",
+   "customerID": "int",
+   "description": "string",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime",
+   "createdBy": "int",
+   "diagramType": "string",
+   "measurement": "int",
+   "measurementUnit": "string"
+  },
+  "actions": {
+   "get": [],
+   "search": [
+    "officeID",
+    "customerID",
+    "dateUpdated",
+    "diagramType",
+    "includeData"
+   ],
+   "update": [
+    "diagramID",
+    "measurement",
+    "measurementUnit"
+   ]
+  },
+  "kbPages": [
+   "diagrams-get-getdata",
+   "diagrams-search-list",
+   "diagrams-update",
+   "diagrams"
+  ]
+ },
+ "disbursement": {
+  "pk": "disbursementID",
+  "idsKey": "disbursementIDs",
+  "getParam": "disbursementIDs",
+  "plural": "disbursements",
+  "fields": {
+   "disbursementID": "int",
+   "gatewayDisbursementID": "int",
+   "dateCreated": "date",
+   "dateUpdated": "date",
+   "amount": "decimal"
+  },
+  "actions": {
+   "get": [
+    "gatewayDisbursementIDs"
+   ],
+   "search": [
+    "gatewayDisbursementIDs",
+    "gatewayDisbursementID",
+    "dateCreated",
+    "dateUpdated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "disbursements-get",
+   "disbursements-search-list",
+   "disbursements"
+  ]
+ },
+ "disbursementItem": {
+  "pk": "disbursementItemID",
+  "idsKey": "disbursementItemIDs",
+  "getParam": "disbursementItemIDs",
+  "plural": "disbursementItems",
+  "fields": {
+   "disbursementItemID": "int",
+   "gatewayDisbursementEntryID": "int",
+   "gatewayDisbursementID": "int",
+   "dateCreated": "date",
+   "dateUpdated": "date",
+   "billingFirstName": "string",
+   "billingLastName": "string",
+   "amount": "decimal",
+   "actualAmount": "decimal",
+   "description": "string",
+   "isFee": "int",
+   "gatewayEventID": "int",
+   "gatewayEventType": "string",
+   "gatewayEventFeeType": "string",
+   "gatewayEventDescription": "string"
+  },
+  "actions": {
+   "get": [
+    "gatewayDisbursementEntryIDs"
+   ],
+   "search": [
+    "gatewayDisbursementEntryIDs",
+    "gatewayDisbursementEntryID",
+    "gatewayDisbursementID",
+    "dateCreated",
+    "dateUpdated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "disbursement-items-get",
+   "disbursement-items-search-list",
+   "disbursement-items"
+  ]
+ },
+ "document": {
+  "pk": "uploadID",
+  "idsKey": "documentIDs",
+  "getParam": "uploadIDs",
+  "plural": "documents",
+  "fields": {
+   "uploadID": "int",
+   "officeID": "int",
+   "customerID": "int",
+   "dateAdded": "string",
+   "addedBy": "int",
+   "description": "string",
+   "showCustomer": "int",
+   "showTech": "int",
+   "appointmentID": "int",
+   "prefix": "int",
+   "dateUpdated": "datetime",
+   "documentLink": "string"
+  },
+  "actions": {
+   "search": [
+    "uploadIDs",
+    "officeIDs",
+    "officeID",
+    "customerIDs",
+    "customerID",
+    "appointmentIDs",
+    "appointmentID",
+    "formTemplateID",
+    "dateAdded",
+    "includeData",
+    "dateUpdated"
+   ],
+   "get": [
+    "uploadIDs",
+    "includeDocumentLink"
+   ],
+   "[id]": [
+    "includeDocumentLink"
+   ],
+   "create": [
+    "customerID",
+    "description",
+    "appointmentID",
+    "showCustomer",
+    "showTech"
+   ],
+   "createEncoded": [
+    "customerID",
+    "description",
+    "appointmentID",
+    "showCustomer",
+    "showTech",
+    "encodedFile",
+    "filename"
+   ],
+   "update": [
+    "customerID",
+    "description",
+    "appointmentID",
+    "showCustomer",
+    "showTech",
+    "uploadID"
+   ],
+   "delete": [
+    "customerID",
+    "uploadID"
+   ]
+  },
+  "kbPages": [
+   "documents-create-encoded-base64-upload",
+   "documents-create-file-upload",
+   "documents-delete",
+   "documents-get-data",
+   "documents-search-list",
+   "documents-update",
+   "documents"
+  ]
+ },
+ "door": {
+  "pk": "doorID",
+  "idsKey": "doorIDs",
+  "getParam": "doorIDs",
+  "plural": "doors",
+  "fields": {
+   "doorID": "int",
+   "lat": "decimal",
+   "lng": "decimal",
+   "timeCreated": "string",
+   "employeeID": "int",
+   "name": "string",
+   "address": "string",
+   "city": "string",
+   "state": "string",
+   "zip": "string",
+   "phone": "string",
+   "status": "int",
+   "notes": "string",
+   "email": "string",
+   "callbackTime": "string",
+   "knockCounter": "int",
+   "countryID": "string",
+   "officeID": "string",
+   "dateUpdated": "date"
+  },
+  "actions": {
+   "search": [
+    "doorID",
+    "lat",
+    "lng",
+    "employeeID",
+    "searchDistance",
+    "centerLat",
+    "centerLng",
+    "includeData",
+    "dateCreated",
+    "timeCreated",
+    "dateUpdated",
+    "officeIDs"
+   ],
+   "get": [
+    "doorIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "doors-get",
+   "doors-search-list",
+   "doors"
+  ]
+ },
+ "employee": {
+  "pk": "employeeID",
+  "idsKey": "employeeIDs",
+  "getParam": "employeeIDs",
+  "plural": "employees",
+  "fields": {
+   "employeeID": "int",
+   "officeID": "int",
+   "active": "int",
+   "fname": "string",
+   "lname": "string",
+   "initials": "string",
+   "nickname": "string",
+   "type": "int",
+   "phone": "string",
+   "email": "int",
+   "username": "string",
+   "experience": "int",
+   "pic": "string",
+   "linkedEmployeeIDs": "int",
+   "employeeLink": "string",
+   "licenseNumber": "string",
+   "supervisorID": "int",
+   "roamingRep": "int",
+   "teamIDs": "int",
+   "primaryTeam": "int",
+   "skills": "object",
+   "regionalManagerOfficeIDs": "string",
+   "lastLogin": "datetime",
+   "accessControlProfileID": "int",
+   "accessControlProfileDescription": "string",
+   "startAddress": "string",
+   "startCity": "string",
+   "startState": "string",
+   "startZip": "string",
+   "startLat": "decimal",
+   "startLng": "decimal",
+   "endAddress": "string",
+   "endCity": "string",
+   "endState": "string",
+   "endZip": "string",
+   "endLat": "decimal",
+   "endLng": "decimal",
+   "dateUpdated": "date",
+   "twoFactorRequired": "int",
+   "twoFactorConfigDueDate": "datetime",
+   "commissionRate": "decimal",
+   "salesCommissionRate": "decimal",
+   "serviceCommissionRate": "decimal",
+   "scheduleCommissionRate": "decimal"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "active",
+    "employeeIDs",
+    "employeeID",
+    "yearsExperience",
+    "lname",
+    "fname",
+    "type",
+    "employeeLink",
+    "roamingRep",
+    "teamID",
+    "primaryTeam",
+    "phone",
+    "email",
+    "includeData",
+    "accessControlProfileID",
+    "username",
+    "dateUpdated",
+    "dateUpdatedStart"
+   ],
+   "get": [
+    "employeeIDs",
+    "includeCommissionData",
+    "dataLink"
+   ],
+   "[id]": [],
+   "create": [
+    "type",
+    "fname",
+    "lname",
+    "phone",
+    "email",
+    "username",
+    "password",
+    "roamingRep",
+    "roamingMaster",
+    "employeeLink",
+    "accessControlProfileID",
+    "accessControl",
+    "active",
+    "primaryTeam",
+    "supervisorID",
+    "experience",
+    "regionalManagers",
+    "licenseNumber",
+    "startAddress",
+    "startCity",
+    "startState",
+    "startZip",
+    "endAddress",
+    "endCity",
+    "endState",
+    "endZip",
+    "employeeSkills",
+    "pic",
+    "ignoreOfficeRadius",
+    "twoFactorRequired",
+    "twoFactorConfigDueDate",
+    "nickname"
+   ],
+   "update": [
+    "type",
+    "fname",
+    "lname",
+    "phone",
+    "email",
+    "username",
+    "password",
+    "roamingRep",
+    "roamingMaster",
+    "employeeLink",
+    "accessControlProfileID",
+    "accessControl",
+    "active",
+    "primaryTeam",
+    "supervisorID",
+    "experience",
+    "employeeID",
+    "removeVisualGrouping",
+    "regionalManagers",
+    "licenseNumber",
+    "startAddress",
+    "startCity",
+    "startState",
+    "startZip",
+    "endAddress",
+    "endCity",
+    "endState",
+    "endZip",
+    "employeeSkills",
+    "pic",
+    "ignoreOfficeRadius",
+    "twoFactorRequired",
+    "twoFactorConfigDueDate",
+    "nickname"
+   ],
+   "dealias": [
+    "employeeID",
+    "employeeLink",
+    "active",
+    "useBothKeys"
+   ],
+   "reset": [
+    "employeeID",
+    "username",
+    "sendEmail",
+    "sendSMS"
+   ]
+  },
+  "kbPages": [
+   "employees-create",
+   "employees-dealias",
+   "employees-get-data",
+   "employees-reset-password",
+   "employees-search-list",
+   "employees-update",
+   "employees"
+  ]
+ },
+ "employeeLocation": {
+  "pk": "locationID",
+  "idsKey": "employeeLocationIDs",
+  "getParam": "locationIDs",
+  "plural": "employeeLocations",
+  "fields": {
+   "locationID": "int",
+   "employeeID": "int",
+   "officeID": "int",
+   "time": "int",
+   "latitude": "decimal",
+   "longitude": "decimal"
+  },
+  "actions": {
+   "search": [
+    "locationIDs",
+    "employeeID",
+    "officeID",
+    "time",
+    "includeData"
+   ],
+   "get": [
+    "locationIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "employee-locations-get",
+   "employee-locations-search-list",
+   "employee-locations"
+  ]
+ },
+ "form": {
+  "pk": "formID",
+  "idsKey": "formIDs",
+  "getParam": "contractIDs",
+  "plural": "forms",
+  "fields": {
+   "formID": "int",
+   "customerID": "int",
+   "dateSigned": "string",
+   "dateAdded": "string",
+   "unitID": "int",
+   "employeeID": "int",
+   "documentState": "int",
+   "formTemplateID": "int",
+   "formDescription": "string",
+   "contractID": "int",
+   "documentLink": "string"
+  },
+  "actions": {
+   "search": [
+    "formIDs",
+    "officeIDs",
+    "customerID",
+    "dateSigned",
+    "dateAdded",
+    "unitID",
+    "employeeID",
+    "documentState",
+    "formTemplateID",
+    "includeData",
+    "contractIDs"
+   ],
+   "get": [
+    "contractIDs",
+    "includeDocumentLink"
+   ],
+   "[id]": [
+    "includeDocumentLink"
+   ]
+  },
+  "kbPages": [
+   "forms-get",
+   "forms-search-list",
+   "forms"
+  ]
+ },
+ "genericFlag": {
+  "pk": "genericFlagID",
+  "idsKey": "genericFlagIDs",
+  "getParam": "genericFlagIDs",
+  "plural": "genericFlags",
+  "fields": {
+   "genericFlagID": "int",
+   "officeIDs": "int",
+   "officeID": "int",
+   "code": "string",
+   "description": "string",
+   "status": "int",
+   "type": "string",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "search": [
+    "genericFlagIDs",
+    "officeIDs",
+    "code",
+    "description",
+    "status",
+    "type",
+    "includeData",
+    "dateCreated",
+    "dateUpdated"
+   ],
+   "get": [
+    "genericFlagIDs"
+   ],
+   "[id]": [],
+   "create": [
+    "code",
+    "description",
+    "type",
+    "officeID",
+    "status"
+   ],
+   "update": [
+    "genericFlagID",
+    "code",
+    "description",
+    "type",
+    "officeID",
+    "status"
+   ]
+  },
+  "kbPages": [
+   "generic-flags-create",
+   "generic-flags-get-data",
+   "generic-flags-search-list",
+   "generic-flags-update",
+   "generic-flags"
+  ]
+ },
+ "genericFlagAssignment": {
+  "pk": "genericFlagAssignmentID",
+  "idsKey": "genericFlagAssignmentIDs",
+  "getParam": "genericFlagAssignmentIDs",
+  "plural": "genericFlagAssignments",
+  "fields": {
+   "genericFlagAssignmentID": "int",
+   "genericFlagID": "int",
+   "entityID": "int",
+   "type": "string",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "search": [
+    "genericFlagAssignmentIDs",
+    "genericFlagIDs",
+    "entityIDs",
+    "type",
+    "includeData",
+    "officeIDs",
+    "officeID",
+    "dateCreated",
+    "dateUpdated"
+   ],
+   "get": [
+    "genericFlagAssignmentIDs",
+    "genericFlagAssignmentID"
+   ],
+   "[id]": [],
+   "create": [
+    "genericFlagID",
+    "entityID",
+    "type"
+   ],
+   "update": [
+    "genericFlagAssignmentID",
+    "genericFlagID"
+   ],
+   "delete": [
+    "genericFlagAssignmentID"
+   ]
+  },
+  "kbPages": [
+   "generic-flag-assignments-create",
+   "generic-flag-assignments-delete",
+   "generic-flag-assignments-get-getdata",
+   "generic-flag-assignments-search-list",
+   "generic-flag-assignments-update",
+   "generic-flag-assignments"
+  ]
+ },
+ "glAccount": {
+  "pk": "glAccountID",
+  "idsKey": "glAccountIDs",
+  "getParam": "glAccountIDs",
+  "plural": "glAccounts",
+  "fields": {
+   "glAccountID": "int",
+   "glNumber": "int",
+   "officeID": "int",
+   "title": "string",
+   "description": "string",
+   "visible": "int"
+  },
+  "actions": {
+   "search": [
+    "glAccountIDs",
+    "glAccountID",
+    "glNumber",
+    "officeIDs",
+    "includeData"
+   ],
+   "get": [
+    "glAccountIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "gl-accounts-get",
+   "gl-accounts-search-list",
+   "gl-accounts"
+  ]
+ },
+ "group": {
+  "pk": "groupID",
+  "idsKey": "groupIDs",
+  "getParam": "groupIDs",
+  "plural": "groups",
+  "fields": {
+   "groupID": "int",
+   "templateID": "int",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "search": [
+    "groupIDs",
+    "groupID",
+    "officeIDs",
+    "includeData",
+    "date",
+    "dateUpdated"
+   ],
+   "get": [
+    "groupIDs"
+   ],
+   "[id]": [],
+   "create": [
+    "date",
+    "templateID",
+    "title"
+   ],
+   "update": [
+    "title",
+    "groupID"
+   ]
+  },
+  "kbPages": [
+   "groups-create",
+   "groups-get-data",
+   "groups-search-list",
+   "groups-update",
+   "groups"
+  ]
+ },
+ "insect": {
+  "pk": "insectID",
+  "idsKey": "insectIDs",
+  "getParam": "insectIDs",
+  "plural": "insects",
+  "fields": {
+   "insectID": "int",
+   "officeID": "int",
+   "name": "string",
+   "family": "string",
+   "threat": "string",
+   "fact": "string",
+   "about1": "string",
+   "about2": "string",
+   "aboutBlurb": "string",
+   "funFacts": "string",
+   "factBlurb": "string",
+   "image": "string",
+   "visible": "int",
+   "system": "int"
+  },
+  "actions": {
+   "search": [
+    "insectIDs",
+    "insectID",
+    "officeIDs",
+    "includeData",
+    "visible"
+   ],
+   "get": [
+    "insectIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "insects-get",
+   "insects-search-list",
+   "insects"
+  ]
+ },
+ "knock": {
+  "pk": "knockID",
+  "idsKey": "knockIDs",
+  "getParam": "knockIDs",
+  "plural": "knocks",
+  "fields": {
+   "knockID": "int",
+   "type": "int",
+   "doorID": "int",
+   "serviceID": "int",
+   "employeeID": "int",
+   "dateAdded": "string",
+   "dateUpdated": "date"
+  },
+  "actions": {
+   "search": [
+    "knockID",
+    "doorID",
+    "includeData",
+    "dateAdded",
+    "dateUpdated"
+   ],
+   "get": [
+    "knockIDs",
+    "knockID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "knocks-get",
+   "knocks-search-list",
+   "knocks"
+  ]
+ },
+ "license": {
+  "pk": "licenseID",
+  "idsKey": "licenseIDs",
+  "getParam": "licenseIDs",
+  "plural": "licenses",
+  "fields": {
+   "licenseID": "int",
+   "employeeID": "int",
+   "licenseNumber": "string",
+   "isWDOLicense": "int"
+  },
+  "actions": {
+   "create": [
+    "employeeID",
+    "licenseNumber",
+    "isWDOLicense",
+    "states",
+    "skills"
+   ],
+   "delete": [
+    "licenseIDs"
+   ],
+   "get": [
+    "licenseID"
+   ],
+   "search": [
+    "licenseIDs",
+    "employeeIDs",
+    "includeData"
+   ],
+   "update": [
+    "licenseID",
+    "licenseNumber",
+    "states",
+    "skills"
+   ]
+  },
+  "kbPages": [
+   "licenses-create",
+   "licenses-delete",
+   "licenses-get",
+   "licenses-search-list",
+   "licenses-update",
+   "licenses"
+  ]
+ },
+ "location": {
+  "pk": "locationID",
+  "idsKey": "locationIDs",
+  "getParam": "locationIDs",
+  "plural": "locations",
+  "fields": {
+   "locationID": "int",
+   "officeID": "int",
+   "name": "string",
+   "visible": "int",
+   "system": "int"
+  },
+  "actions": {
+   "search": [
+    "locationIDs",
+    "locationID",
+    "officeIDs",
+    "visible",
+    "includeData"
+   ],
+   "get": [
+    "locationIDs",
+    "locationID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "locations-get",
+   "locations-search-list",
+   "locations"
+  ]
+ },
+ "note": {
+  "pk": "noteID",
+  "idsKey": "noteIDs",
+  "getParam": "noteIDs",
+  "plural": "notes",
+  "fields": {
+   "noteID": "int",
+   "officeIDs": "int",
+   "customerID": "int",
+   "customerName": "string",
+   "customerSpouse": "string",
+   "companyName": "string",
+   "employeeID": "int",
+   "employeeName": "string",
+   "date": "string",
+   "showCustomer": "int",
+   "showTech": "int",
+   "cancellationReasonID": "int",
+   "cancellationReason": "string",
+   "typeID": "int",
+   "type": "int",
+   "notes": "string",
+   "referenceID": "int",
+   "dateAdded": "string",
+   "dateUpdated": "string",
+   "contactTypeCategories": "string",
+   "openCount": "int",
+   "clicksCount": "int",
+   "emailStatus": "string"
+  },
+  "actions": {
+   "search": [
+    "noteIDs",
+    "officeIDs",
+    "customerIDs",
+    "date",
+    "dateAdded",
+    "typeIDs",
+    "employeeIDs",
+    "content",
+    "cancellationReason",
+    "referenceID",
+    "dateUpdated",
+    "includeData"
+   ],
+   "get": [
+    "noteIDs",
+    "noteID"
+   ],
+   "[id]": [],
+   "create": [
+    "customerID",
+    "date",
+    "employeeID",
+    "contactType",
+    "notes",
+    "sendTo",
+    "showOnInvoice",
+    "cancellationReason",
+    "showTech",
+    "showCustomer",
+    "referenceID"
+   ],
+   "update": [
+    "customerID",
+    "date",
+    "employeeID",
+    "contactType",
+    "notes",
+    "sendTo",
+    "showOnInvoice",
+    "cancellationReason",
+    "showTech",
+    "showCustomer",
+    "referenceID",
+    "contactID"
+   ],
+   "delete": [
+    "customerID",
+    "contactID"
+   ]
+  },
+  "kbPages": [
+   "notes-create",
+   "notes-delete",
+   "notes-get",
+   "notes-search-list",
+   "notes-update",
+   "notes"
+  ]
+ },
+ "office": {
+  "pk": "officeID",
+  "idsKey": "officeIDs",
+  "getParam": "officeIDs",
+  "plural": "offices",
+  "fields": {
+   "officeID": "int",
+   "officeName": "string",
+   "companyID": "int",
+   "licenseNumber": "int",
+   "contactNumber": "string",
+   "contactEmail": "string",
+   "website": "string",
+   "timeZone": "string",
+   "address": "string",
+   "city": "string",
+   "state": "string",
+   "zip": "string",
+   "invoiceAddress": "string",
+   "invoiceCity": "string",
+   "invoiceState": "string",
+   "invoiceZip": "string",
+   "cautionStatements": "string",
+   "officeLatitude": "decimal",
+   "officeLongitude": "decimal"
+  },
+  "actions": {
+   "search": [
+    "officeID",
+    "companyID",
+    "includeData"
+   ],
+   "get": [
+    "officeIDs",
+    "officeID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "offices-get",
+   "offices-search-list",
+   "offices"
+  ]
+ },
+ "onMyWayNotification": {
+  "pk": "onMyWayNotificationID",
+  "idsKey": "onMyWayNotificationIDs",
+  "getParam": "onMyWayNotificationIDs",
+  "plural": "onMyWayNotifications",
+  "fields": {
+   "onMyWayNotificationID": "int",
+   "appointmentID": "int",
+   "employeeID": "int",
+   "customerID": "int",
+   "esriDuration": "decimal",
+   "osrmDuration": "decimal",
+   "eta": "string",
+   "etaUpdated": "datetime",
+   "routePolyline": "string",
+   "routeFinishedTime": "datetime",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "get": [
+    "onMyWayNotificationID"
+   ],
+   "search": [
+    "onMyWayNotificationID",
+    "appointmentID",
+    "employeeID",
+    "customerID",
+    "dateCreated",
+    "dateUpdated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "on-my-way-notifications-get",
+   "on-my-way-notifications-search-list",
+   "on-my-way-notifications"
+  ]
+ },
+ "payment": {
+  "pk": "paymentID",
+  "idsKey": "paymentIDs",
+  "getParam": "paymentIDs",
+  "plural": "payments",
+  "fields": {
+   "paymentID": "int",
+   "officeID": "int",
+   "customerID": "int",
+   "date": "string",
+   "paymentMethod": "int",
+   "amount": "decimal",
+   "appliedAmount": "decimal",
+   "unassignedAmount": "decimal",
+   "status": "int",
+   "invoiceIDs": "int",
+   "paymentApplications": "string",
+   "employeeID": "int",
+   "officePayment": "int",
+   "collectionPayment": "int",
+   "writeOff": "int",
+   "paymentOrigin": "int",
+   "originalPaymentID": "int",
+   "lastFour": "string",
+   "notes": "string",
+   "batchOpened": "string",
+   "batchClosed": "string",
+   "paymentSource": "string",
+   "creditMemo": "int",
+   "customerNotes": "string",
+   "dateUpdated": "datetime",
+   "transactionID": "int",
+   "subscriptionID": "int",
+   "cardType": "string",
+   "ticketID": "int",
+   "dateApplied": "datetime",
+   "taxCollected": "decimal"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "paymentIDs",
+    "customerIDs",
+    "amount",
+    "date",
+    "paymentMethod",
+    "status",
+    "dateApplied",
+    "employeeID",
+    "originalPaymentID",
+    "includeData",
+    "dateUpdated",
+    "subscriptionID"
+   ],
+   "get": [
+    "paymentIDs"
+   ],
+   "[id]": [],
+   "create": [
+    "doCharge",
+    "paymentMethod",
+    "customerID",
+    "amount",
+    "employeeID",
+    "notes",
+    "ticketID",
+    "subscriptionID",
+    "paymentProfileID",
+    "status",
+    "cardType",
+    "lastFour"
+   ],
+   "createRefund": [
+    "paymentID",
+    "amount",
+    "skipProcessing",
+    "notes"
+   ],
+   "createWriteoff": [
+    "customerID",
+    "amount",
+    "couponNumber",
+    "couponDescription",
+    "notes"
+   ]
+  },
+  "kbPages": [
+   "payments-create-payment",
+   "payments-create-refund",
+   "payments-create-write-off",
+   "payments-get-payment-data",
+   "payments-search-list",
+   "payments"
+  ]
+ },
+ "paymentPriority": {
+  "pk": "paymentPriorityID",
+  "idsKey": "paymentPriorityIDs",
+  "getParam": "paymentPriorityIDs",
+  "plural": "paymentPriorities",
+  "fields": {
+   "paymentPriorityID": "int",
+   "paymentID": "int",
+   "limitType": "string",
+   "ticketID": "int",
+   "subscriptionID": "int",
+   "referenceID": "int",
+   "transactionID": "string"
+  },
+  "actions": {
+   "get": [
+    "paymentPriorityID"
+   ],
+   "search": [
+    "paymentPriorityIDs",
+    "paymentID",
+    "limitType",
+    "referenceID",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "payment-prioritys-get",
+   "payment-prioritys-search-list",
+   "payment-prioritys"
+  ]
+ },
+ "paymentProfile": {
+  "pk": "paymentProfileID",
+  "idsKey": "paymentProfileIDs",
+  "getParam": "paymentProfileIDs",
+  "plural": "paymentProfiles",
+  "fields": {
+   "paymentProfileID": "int",
+   "customerID": "int",
+   "officeID": "int",
+   "createdBy": "int",
+   "description": "string",
+   "dateCreated": "string",
+   "status": "int",
+   "statusNotes": "string",
+   "billingName": "string",
+   "billingAddress1": "string",
+   "billingAddress2": "string",
+   "billingCountryID": "int",
+   "billingCity": "string",
+   "billingState": "string",
+   "billingZip": "string",
+   "billingPhone": "string",
+   "billingEmail": "string",
+   "paymentMethod": "int",
+   "gateway": "string",
+   "merchantID": "string",
+   "merchantToken": "string",
+   "lastFour": "string",
+   "expMonth": "string",
+   "expYear": "string",
+   "cardType": "string",
+   "bankName": "string",
+   "accountNumber": "string",
+   "routingNumber": "string",
+   "checkType": "int",
+   "accountType": "int",
+   "failedAttempts": "int",
+   "sentFailureDate": "string",
+   "lastAttemptDate": "string",
+   "paymentHoldDate": "string",
+   "retryPoints": "int",
+   "initialTransactionID": "string",
+   "lastDeclineType": "string",
+   "dateUpdated": "datetime",
+   "conveniencePaymentPlans": "array",
+   "conveniencePaymentPlanID": "int",
+   "active": "int",
+   "title": "string",
+   "frequency": "int",
+   "nextChargeDate": "datetime",
+   "nextChargeAmount": "decimal",
+   "endDate": "datetime",
+   "includeInitialInvoices": "int",
+   "updatedBy": "int"
+  },
+  "actions": {
+   "search": [
+    "paymentProfileIDs",
+    "customerIDs",
+    "officeIDs",
+    "dateCreated",
+    "status",
+    "billingState",
+    "billingZip",
+    "paymentMethod",
+    "gateway",
+    "cardType",
+    "includeData",
+    "dateUpdated"
+   ],
+   "get": [
+    "paymentProfileIDs",
+    "paymentProfileID",
+    "includeConveniencePayment"
+   ],
+   "[id]": [],
+   "create": [
+    "customerID",
+    "billingName",
+    "billingAddress1",
+    "billingAddress2",
+    "billingCity",
+    "billingState",
+    "billingZip",
+    "billingCountryID",
+    "paymentMethod",
+    "gateway",
+    "bankName",
+    "accountNumber",
+    "routingNumber",
+    "checkType",
+    "accountType",
+    "merchantID",
+    "merchantToken",
+    "autopay",
+    "billingEmail",
+    "lastFour",
+    "paymentHoldDate"
+   ],
+   "update": [
+    "paymentProfileID",
+    "billingFName",
+    "billingLName",
+    "billingAddress1",
+    "billingAddress2",
+    "billingCity",
+    "billingState",
+    "billingZip",
+    "billingCountryID",
+    "expMonth",
+    "expYear",
+    "billingEmail",
+    "accountNumber",
+    "routingNumber",
+    "autopay",
+    "paymentHoldDate"
+   ],
+   "delete": [
+    "paymentProfileID"
+   ]
+  },
+  "kbPages": [
+   "payment-profiles-create",
+   "payment-profiles-delete",
+   "payment-profiles-get",
+   "payment-profiles-search-list",
+   "payment-profiles-update",
+   "payment-profiles"
+  ]
+ },
+ "product": {
+  "pk": "productID",
+  "idsKey": "productIDs",
+  "getParam": "productIDs",
+  "plural": "products",
+  "fields": {
+   "productID": "int",
+   "officeID": "int",
+   "description": "string",
+   "glAccountID": "string",
+   "amount": "decimal",
+   "taxable": "int",
+   "code": "string",
+   "category": "string",
+   "visible": "int",
+   "salesVisible": "int",
+   "recurring": "int"
+  },
+  "actions": {
+   "search": [
+    "productID",
+    "officeIDs",
+    "code",
+    "category",
+    "visible",
+    "salesVisible",
+    "description",
+    "includeData"
+   ],
+   "get": [
+    "productIDs",
+    "productID"
+   ],
+   "[id]": [],
+   "create": [
+    "officeID",
+    "description",
+    "amount",
+    "taxable",
+    "code",
+    "category",
+    "visible",
+    "salesVisible",
+    "recurring"
+   ],
+   "update": [
+    "officeID",
+    "description",
+    "amount",
+    "taxable",
+    "code",
+    "category",
+    "visible",
+    "salesVisible",
+    "recurring",
+    "productID"
+   ]
+  },
+  "kbPages": [
+   "products-create",
+   "products-get-data",
+   "products-search-list",
+   "products-update",
+   "products"
+  ]
+ },
+ "region": {
+  "pk": "regionID",
+  "idsKey": "regionIDs",
+  "getParam": "regionIDs",
+  "plural": "regions",
+  "fields": {
+   "regionID": "int",
+   "regionIDs": "int",
+   "officeIDs": "int",
+   "description": "string",
+   "created": "string",
+   "deleted": "string",
+   "points": "string",
+   "type": "string",
+   "active": "string"
+  },
+  "actions": {
+   "search": [
+    "regionIDs",
+    "officeIDs",
+    "description",
+    "created",
+    "deleted",
+    "type",
+    "active",
+    "includeData"
+   ],
+   "get": [
+    "regionIDs"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "regions-get-getdata",
+   "regions-search-list",
+   "regions"
+  ]
+ },
+ "reserviceReason": {
+  "pk": "reserviceReasonID",
+  "idsKey": "reserviceReasonIDs",
+  "getParam": "reserviceReasonIDs",
+  "plural": "reserviceReasons",
+  "fields": {
+   "reserviceReasonID": "int",
+   "officeID": "int",
+   "visible": "int",
+   "reason": "string"
+  },
+  "actions": {
+   "get": [
+    "reserviceReasonID"
+   ],
+   "search": [
+    "reserviceReasonIDs",
+    "reserviceReasonID",
+    "officeIDs",
+    "officeID",
+    "visible",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "reservice-reasons-get",
+   "reservice-reasons-search-list",
+   "reservice-reasons"
+  ]
+ },
+ "review": {
+  "pk": "feedbackID",
+  "idsKey": "reviewIDs",
+  "getParam": "feedbackIDs",
+  "plural": "reviews",
+  "fields": {
+   "feedbackID": "int",
+   "officeIDs": "int",
+   "customerID": "int",
+   "appointmentID": "int",
+   "date": "string",
+   "starRating": "int",
+   "feedback": "string",
+   "favorable": "int",
+   "Customer": "object",
+   "profane": "int"
+  },
+  "actions": {
+   "search": [
+    "feedbackIDs",
+    "officeIDs",
+    "customerIDs",
+    "appointmentIDs",
+    "date",
+    "starRating",
+    "favorable",
+    "includeData"
+   ],
+   "get": [
+    "feedbackIDs",
+    "includeCustomers",
+    "pruneSensitiveInfo",
+    "pruneProfanity"
+   ],
+   "[id]": [
+    "includeCustomers",
+    "pruneSensitiveInfo",
+    "pruneProfanity"
+   ],
+   "summary": [
+    "zipCodes",
+    "cities",
+    "officeIDs",
+    "customerIDs",
+    "startTime",
+    "endTime"
+   ],
+   "create": [
+    "appointmentID",
+    "customerID",
+    "starRating",
+    "feedback",
+    "time"
+   ],
+   "update": [
+    "appointmentID",
+    "customerID",
+    "starRating",
+    "feedback",
+    "time",
+    "feedbackID"
+   ],
+   "delete": [
+    "feedbackID"
+   ]
+  },
+  "kbPages": [
+   "reviews-create",
+   "reviews-delete",
+   "reviews-get-data",
+   "reviews-search-list",
+   "reviews-summary",
+   "reviews-update",
+   "reviews"
+  ]
+ },
+ "route": {
+  "pk": "routeID",
+  "idsKey": "routeIDs",
+  "getParam": "routeIDs",
+  "plural": "routes",
+  "fields": {
+   "routeID": "int",
+   "title": "int",
+   "templateID": "int",
+   "dateAdded": "string",
+   "addedBy": "int",
+   "officeID": "int",
+   "groupTitle": "int",
+   "date": "string",
+   "dayNotes": "int",
+   "dayAlert": "int",
+   "dayID": "int",
+   "additionalTechs": "string",
+   "assignedTech": "int",
+   "apiCanSchedule": "int",
+   "scheduleTeams": "string",
+   "scheduleTypes": "string",
+   "averageLatitude": "decimal",
+   "averageLongitude": "decimal",
+   "averageDistance": "decimal",
+   "dateUpdated": "string",
+   "distanceScore": "int",
+   "groupID": "int",
+   "estimatedAppointmentsDurationMinutes": "int",
+   "estimatedDrivingDurationSeconds": "int",
+   "capacityEstimateValue": "int",
+   "lockedRoute": "int",
+   "totalDistance": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "routeIDs",
+    "date",
+    "dateStart",
+    "dateEnd",
+    "assignedTech",
+    "apiCanSchedule",
+    "lastUpdated",
+    "dateUpdated",
+    "employeeTeams",
+    "excludeGlobalSalesTeam",
+    "groupTitle",
+    "includeData",
+    "lockedRoute"
+   ],
+   "get": [
+    "routeIDs",
+    "latitude",
+    "longitude",
+    "maxDistance",
+    "dataLink"
+   ],
+   "[id]": [
+    "latitude",
+    "longitude",
+    "maxDistance"
+   ],
+   "create": [
+    "date",
+    "templateID",
+    "assignedTech",
+    "autoCreateGroup",
+    "groupID",
+    "title"
+   ],
+   "update": [
+    "date",
+    "assignedTech",
+    "autoCreateGroup",
+    "routeID",
+    "groupID",
+    "title"
+   ],
+   "delete": [
+    "routeID"
+   ],
+   "updateDistanceScore": [
+    "routeIDs"
+   ]
+  },
+  "kbPages": [
+   "routes-create",
+   "routes-delete",
+   "routes-get-data",
+   "routes-search-list",
+   "routes-update-distance-score",
+   "routes-update",
+   "routes"
+  ]
+ },
+ "routeTemplate": {
+  "pk": "routeTemplateID",
+  "idsKey": "routeTemplateIDs",
+  "getParam": "routeTemplateIDs",
+  "plural": "routeTemplates",
+  "fields": {
+   "routeTemplateID": "int",
+   "templateID": "int",
+   "officeID": "int",
+   "templateName": "string",
+   "officeDefault": "string",
+   "visible": "string"
+  },
+  "actions": {
+   "get": [
+    "templateID"
+   ],
+   "search": [
+    "templateIDs",
+    "templateID",
+    "officeIDs",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "route-templates-get",
+   "route-templates-search-list",
+   "route-templates"
+  ]
+ },
+ "servicePlan": {
+  "pk": "servicePlanID",
+  "idsKey": "servicePlanIDs",
+  "getParam": "servicePlanIDs",
+  "plural": "servicePlans",
+  "fields": {
+   "servicePlanID": "int",
+   "subscriptionID": "int",
+   "customerID": "int",
+   "billToAccountID": "int",
+   "officeID": "int",
+   "dateAdded": "datetime",
+   "active": "int",
+   "activeText": "string",
+   "serviceID": "int",
+   "serviceType": "string",
+   "initialQuote": "decimal",
+   "initialDiscount": "decimal",
+   "initialServiceTotal": "decimal",
+   "recurringCharge": "decimal",
+   "contractValue": "decimal",
+   "annualRecurringValue": "decimal",
+   "billingFrequency": "int",
+   "frequency": "int",
+   "followupService": "int",
+   "agreementLength": "decimal",
+   "nextService": "datetime",
+   "lastCompleted": "datetime",
+   "soldBy": "int",
+   "soldBy2": "int",
+   "soldBy3": "int",
+   "preferredTech": "int",
+   "addedBy": "int",
+   "initialAppointmentID": "int",
+   "initialStatus": "int",
+   "initialStatusText": "string",
+   "dateCancelled": "datetime",
+   "dateUpdated": "datetime",
+   "subscriptionLink": "string",
+   "poNumber": "string",
+   "appointmentIDs": "string",
+   "completedAppointmentIDs": "string",
+   "cxlNotes": "string",
+   "cancelledBy": "int",
+   "sourceID": "int",
+   "source": "string",
+   "subSourceID": "int",
+   "subSource": "string",
+   "annualRecurringServices": "int",
+   "contractAdded": "datetime",
+   "yifDiscount": "decimal",
+   "nextAppointmentDueDate": "datetime",
+   "recurringTicket": "object",
+   "addOns": "array",
+   "initialAppointment": "object",
+   "nextServicePlanRoundID": "int",
+   "endBillingDate": "date",
+   "cycleStartDate": "date",
+   "cycleEndDate": "date",
+   "cycleAnnualValue": "decimal",
+   "servicePlanRoundIDs": "string",
+   "leadID": "int",
+   "leadDateAdded": "datetime",
+   "leadUpdated": "datetime",
+   "leadAddedBy": "int",
+   "leadSourceID": "int",
+   "leadSource": "string",
+   "leadStatus": "int",
+   "leadStatusText": "string",
+   "leadStageID": "int",
+   "leadStage": "string",
+   "leadAssignedTo": "int",
+   "leadDateAssigned": "datetime",
+   "leadValue": "decimal",
+   "leadDateClosed": "datetime",
+   "leadLostReason": "string",
+   "leadLostReasonText": "string"
+  },
+  "actions": {
+   "create": [
+    "serviceID",
+    "customerID",
+    "billToAccountID",
+    "active",
+    "billingFrequency",
+    "frequency",
+    "seasonalStart",
+    "seasonalEnd",
+    "followupDelay",
+    "agreementLength",
+    "preferredTech",
+    "preferredDays",
+    "preferredStart",
+    "preferredEnd",
+    "sourceID",
+    "subSourceID",
+    "regionID",
+    "renewalFrequency",
+    "renewalDate",
+    "customDate",
+    "customScheduleID",
+    "customSchedule",
+    "billingCustomScheduleTemplateID",
+    "nextBillingDate",
+    "initialBillingDate",
+    "duration",
+    "leadValue",
+    "expirationDate",
+    "addedBy",
+    "dateCancelled",
+    "dateAdded",
+    "soldDate",
+    "billingTermsDays",
+    "poNumber",
+    "callAhead",
+    "autopayPaymentProfileID",
+    "soldBy",
+    "soldBy2",
+    "soldBy3",
+    "autoSchedule",
+    "convertToLead",
+    "subscriptionLink",
+    "serviceCharge",
+    "initialCharge",
+    "addons",
+    "initialAddons",
+    "initialInvoice",
+    "capacityEstimateValue",
+    "nextServicePlanRoundID",
+    "endBillingDate"
+   ],
+   "get": [
+    "includeCancellationReason"
+   ],
+   "search": [
+    "dateAdded",
+    "dateAddedStart",
+    "dateAddedEnd",
+    "dateCancelled",
+    "dateUpdated",
+    "dateUpdatedStart",
+    "dateUpdatedEnd",
+    "dueDate",
+    "lastCompleted",
+    "nextService",
+    "nextBillingDate",
+    "parentID",
+    "templateType",
+    "lastAppointment",
+    "onHold",
+    "sentriconConnected",
+    "sentriconSiteID",
+    "cycleStartDate",
+    "cycleEndDate",
+    "cycleAnnualValue",
+    "leadDateAdded",
+    "leadDateClosed",
+    "leadDateAssigned",
+    "leadUpdated",
+    "includeData"
+   ],
+   "updateLeadStage": [
+    "subscriptionID",
+    "subscriptionLink",
+    "stageID",
+    "status",
+    "lostReason"
+   ],
+   "update": [
+    "subscriptionID",
+    "serviceID",
+    "customerID",
+    "billToAccountID",
+    "active",
+    "billingFrequency",
+    "frequency",
+    "agreementLength",
+    "preferredTech",
+    "preferredDays",
+    "preferredStart",
+    "preferredEnd",
+    "sourceID",
+    "subSourceID",
+    "regionID",
+    "renewalFrequency",
+    "renewalDate",
+    "nextBillingDate",
+    "initialBillingDate",
+    "dateCancelled",
+    "dateAdded",
+    "soldBy",
+    "autoSchedule",
+    "initialInvoice",
+    "leadValue"
+   ]
+  },
+  "kbPages": [
+   "service-plans-create",
+   "service-plans-get-data",
+   "service-plans-search-list",
+   "service-plans-update-lead-stage",
+   "service-plans-update",
+   "service-plans"
+  ]
+ },
+ "servicePlanRound": {
+  "pk": "servicePlanRoundID",
+  "idsKey": "servicePlanRoundIDs",
+  "getParam": "servicePlanRoundIDs",
+  "plural": "servicePlanRounds",
+  "fields": {
+   "servicePlanRoundID": "int",
+   "subscriptionID": "int",
+   "customerID": "int",
+   "billToAccountID": "int",
+   "officeID": "int",
+   "dateAdded": "datetime",
+   "active": "int",
+   "initialQuote": "decimal",
+   "recurringCharge": "decimal",
+   "contractValue": "decimal",
+   "nextServicePlanRoundID": "int",
+   "servicePlanID": "int",
+   "startDate": "date",
+   "endDate": "date",
+   "prerequisiteServicePlanRoundID": "int",
+   "daysAfterPrerequisite": "int",
+   "maxDelay": "int",
+   "skipReasonID": "int",
+   "dateSkipped": "date"
+  },
+  "actions": {
+   "get": [
+    "subscriptionID"
+   ],
+   "optOut": [
+    "subscriptionID",
+    "status"
+   ],
+   "search": [
+    "description",
+    "startDate",
+    "endDate",
+    "skipped",
+    "dateSkipped",
+    "customerIDs",
+    "officeIDs",
+    "active",
+    "includeData"
+   ],
+   "update": [
+    "subscriptionID",
+    "description",
+    "startDate",
+    "endDate",
+    "daysAfterPrerequisite",
+    "maxDelay",
+    "skipReasonID",
+    "skippedNotes"
+   ]
+  },
+  "kbPages": [
+   "service-plan-rounds-get",
+   "service-plan-rounds-opt-out",
+   "service-plan-rounds-search-list",
+   "service-plan-rounds-update",
+   "service-plan-rounds"
+  ]
+ },
+ "serviceType": {
+  "pk": "typeID",
+  "idsKey": "serviceTypeIDs",
+  "getParam": "typeIDs",
+  "plural": "serviceTypes",
+  "fields": {
+   "typeID": "int",
+   "officeID": "int",
+   "description": "string",
+   "frequency": "int",
+   "defaultCharge": "decimal",
+   "category": "string",
+   "reservice": "int",
+   "defaultLength": "int",
+   "defaultInitialCharge": "decimal",
+   "initialID": "int",
+   "minimumRecurringCharge": "decimal",
+   "minimumInitialCharge": "decimal",
+   "regularService": "int",
+   "initial": "int",
+   "glAccountID": "int",
+   "seasonStart": "date",
+   "seasonEnd": "date",
+   "sentricon": "int",
+   "visible": "int",
+   "defaultFollowupDelay": "int",
+   "salesVisible": "int",
+   "billingFrequency": "int",
+   "billingTermsDays": "int",
+   "templateType": "string"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "typeIDs",
+    "description",
+    "category",
+    "reservice",
+    "includeData",
+    "sentricon",
+    "templateType"
+   ],
+   "get": [
+    "typeIDs",
+    "serviceTypeIDs",
+    "includeQuickBooksAccount"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "service-types-get-data",
+   "service-types-search-list",
+   "service-types"
+  ]
+ },
+ "skill": {
+  "pk": "skillID",
+  "idsKey": "skillIDs",
+  "getParam": "skillIDs",
+  "plural": "skills",
+  "fields": {
+   "skillID": "int",
+   "name": "string",
+   "officeID": "int",
+   "visible": "int",
+   "serviceIDs": "array",
+   "productIDs": "array"
+  },
+  "actions": {
+   "create": [
+    "name",
+    "officeID",
+    "visible",
+    "serviceIDs",
+    "productIDs"
+   ],
+   "get": [
+    "skillID"
+   ],
+   "search": [
+    "skillID",
+    "includeData"
+   ],
+   "update": [
+    "skillID",
+    "name",
+    "officeID",
+    "visible",
+    "serviceIDs",
+    "productIDs"
+   ]
+  },
+  "kbPages": [
+   "skills-create",
+   "skills-get",
+   "skills-search-list",
+   "skills-update",
+   "skills"
+  ]
+ },
+ "spot": {
+  "pk": "spotID",
+  "idsKey": "spotIDs",
+  "getParam": "spotIDs",
+  "plural": "spots",
+  "fields": {
+   "spotID": "int",
+   "routeID": "int",
+   "date": "string",
+   "start": "string",
+   "end": "string",
+   "spotCapacity": "int",
+   "description": "string",
+   "currentAppointment": "int",
+   "currentAppointmentDuration": "int",
+   "blockReason": "string",
+   "distanceToPrevious": "decimal",
+   "previousLat": "decimal",
+   "previousLng": "decimal",
+   "prevCustomer": "int",
+   "prevSpotID": "int",
+   "prevAppointmentID": "int",
+   "distanceToNext": "decimal",
+   "nextLat": "decimal",
+   "nextLng": "decimal",
+   "nextCustomer": "int",
+   "nextSpotID": "int",
+   "nextAppointmentID": "int",
+   "apiCanSchedule": "int",
+   "assignedTech": "int",
+   "reserved": "int",
+   "reservationEnd": "string",
+   "subscriptionID": "int",
+   "customerIDs": "array",
+   "appointmentIDs": "array",
+   "distanceToClosest": "decimal",
+   "open": "int",
+   "lastUpdated": "datetime",
+   "dateUpdated": "datetime",
+   "officeID": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "spotIDs",
+    "date",
+    "apiCanSchedule",
+    "assignedTech",
+    "routeID",
+    "routeIDs",
+    "reserved",
+    "includeData",
+    "dateUpdated",
+    "skipBuild"
+   ],
+   "get": [
+    "spotIDs",
+    "latitude",
+    "longitude",
+    "maxDistance",
+    "ignoreInitialDriveTime",
+    "open",
+    "skipBuild"
+   ],
+   "[id]": [
+    "latitude",
+    "longitude",
+    "maxDistance",
+    "ignoreInitialDriveTime",
+    "open"
+   ],
+   "reserve": [
+    "spotID",
+    "spotOptions",
+    "duration"
+   ],
+   "release": [
+    "spotID"
+   ],
+   "block": [
+    "spotID",
+    "spotIDs",
+    "description"
+   ],
+   "unblock": [
+    "spotID",
+    "spotIDs"
+   ],
+   "getSimple": [
+    "spotIDs"
+   ]
+  },
+  "kbPages": [
+   "spots-block",
+   "spots-get-data-full-build",
+   "spots-get-simple-lightweight",
+   "spots-release",
+   "spots-reserve",
+   "spots-search-list",
+   "spots-unblock",
+   "spots"
+  ]
+ },
+ "subscription": {
+  "pk": "subscriptionID",
+  "idsKey": "subscriptionIDs",
+  "getParam": "subscriptionIDs",
+  "plural": "subscriptions",
+  "fields": {
+   "subscriptionID": "int",
+   "customerID": "int",
+   "billToAccountID": "int",
+   "officeID": "int",
+   "dateAdded": "string",
+   "contractAdded": "string",
+   "active": "int",
+   "activeText": "int",
+   "initialQuote": "decimal",
+   "initialDiscount": "decimal",
+   "initialServiceTotal": "decimal",
+   "yifDiscount": "decimal",
+   "recurringCharge": "decimal",
+   "contractValue": "decimal",
+   "billingFrequency": "int",
+   "frequency": "int",
+   "followupService": "int",
+   "agreementLength": "decimal",
+   "nextService": "string",
+   "lastCompleted": "string",
+   "serviceID": "int",
+   "serviceType": "string",
+   "soldBy": "int",
+   "soldBy2": "int",
+   "soldBy3": "int",
+   "preferredTech": "int",
+   "initialAppointmentID": "int",
+   "initialStatus": "int",
+   "initialStatusText": "string",
+   "dateCancelled": "string",
+   "dateUpdated": "string",
+   "cxlNotes": "string",
+   "subscriptionLink": "string",
+   "appointmentIDs": "int",
+   "completedAppointmentIDs": "int",
+   "initialAppointment": "object",
+   "recurringTicket": "object",
+   "addOns": "string",
+   "leadID": "int",
+   "leadDateAdded": "string",
+   "leadUpdated": "string",
+   "leadAddedBy": "int",
+   "leadSourceID": "int",
+   "leadSource": "string",
+   "leadStatus": "int",
+   "leadStageID": "int",
+   "leadStage": "string",
+   "leadAssignedTo": "int",
+   "leadDateAssigned": "string",
+   "leadValue": "decimal",
+   "leadDateClosed": "string",
+   "leadLostReason": "string",
+   "sourceID": "int",
+   "source": "string",
+   "annualRecurringServices": "int",
+   "unitIDs": "int",
+   "regionID": "int",
+   "initialInvoice": "string",
+   "initialBillingDate": "string",
+   "renewalFrequency": "int",
+   "renewalDate": "string",
+   "customDate": "string",
+   "sentriconConnected": "int",
+   "sentriconSiteID": "string",
+   "seasonalStart": "string",
+   "seasonalEnd": "string",
+   "nextBillingDate": "string",
+   "maxMonthlyCharge": "decimal",
+   "expirationDate": "string",
+   "lastAppointment": "string",
+   "duration": "string",
+   "preferredDays": "int",
+   "preferredStart": "string",
+   "preferredEnd": "string",
+   "annualRecurringValue": "decimal",
+   "addedBy": "int",
+   "nextAppointmentDueDate": "datetime",
+   "cancelledBy": "int",
+   "poNumber": "string",
+   "leadStatusText": "string",
+   "leadLostReasonText": "string",
+   "subSourceID": "int",
+   "subSource": "string",
+   "sentriconAnniversaryDate": "date",
+   "templateType": "string",
+   "parentID": "int",
+   "callAhead": "int",
+   "autopayPaymentProfileID": "int",
+   "billingTermsDays": "int",
+   "onHold": "int",
+   "customScheduleID": "int",
+   "includedInitialOnCustomSchedule": "int",
+   "capacityEstimate": "int",
+   "autoSchedule": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "active",
+    "customerIDs",
+    "subscriptionIDs",
+    "soldBy",
+    "preferredTech",
+    "dateAdded",
+    "dateCancelled",
+    "dateUpdated",
+    "serviceType",
+    "serviceID",
+    "frequency",
+    "dueDate",
+    "lastCompleted",
+    "dateUpdatedStart",
+    "dateUpdatedEnd",
+    "dateAddedStart",
+    "dateAddedEnd",
+    "contractIDs",
+    "leadDateClosed",
+    "leadDateAssigned",
+    "leadStageID",
+    "leadAssignedTo",
+    "leadAddedBy",
+    "leadDateAdded",
+    "leadUpdated",
+    "leadSourceID",
+    "sourceID",
+    "nextService",
+    "regionID",
+    "lastRegularServiceDate",
+    "lastRegularServiceStatus",
+    "sentriconConnected",
+    "sentriconSiteID",
+    "nextBillingDate",
+    "includeData",
+    "templateType",
+    "lastAppointment",
+    "onHold",
+    "autoSchedule"
+   ],
+   "get": [
+    "subscriptionIDs",
+    "includeCancellationReason",
+    "includeInitialAppointments",
+    "includeCustomSchedule",
+    "dataLink"
+   ],
+   "[id]": [
+    "includeCancellationReason"
+   ],
+   "create": [
+    "subscriptionLink",
+    "serviceID",
+    "customerID",
+    "billToAccountID",
+    "active",
+    "billingFrequency",
+    "frequency",
+    "followupDelay",
+    "agreementLength",
+    "preferredTech",
+    "preferredDays",
+    "preferredStart",
+    "preferredEnd",
+    "sourceID",
+    "regionID",
+    "renewalFrequency",
+    "renewalDate",
+    "customDate",
+    "customScheduleID",
+    "nextBillingDate",
+    "duration",
+    "soldBy",
+    "soldBy2",
+    "soldBy3",
+    "serviceCharge",
+    "addons",
+    "initialCharge",
+    "initialAddons",
+    "fname",
+    "lname",
+    "companyName",
+    "address",
+    "city",
+    "state",
+    "zip",
+    "phone1",
+    "phone2",
+    "email",
+    "officeID",
+    "employeeID",
+    "convertToLead",
+    "leadValue",
+    "subscriptionID",
+    "status",
+    "stageID",
+    "lostReason",
+    "seasonalStart",
+    "seasonalEnd",
+    "subSourceID",
+    "billingCustomScheduleTemplateID",
+    "initialBillingDate",
+    "dateAdded",
+    "soldDate",
+    "addedBy",
+    "dateCancelled",
+    "expirationDate",
+    "billingTermsDays",
+    "poNumber",
+    "callAhead",
+    "autopayPaymentProfileID",
+    "autoSchedule",
+    "initialInvoice",
+    "capacityEstimateValue",
+    "addInitialService",
+    "initialServiceDate"
+   ],
+   "update": [
+    "subscriptionLink",
+    "serviceID",
+    "customerID",
+    "billToAccountID",
+    "active",
+    "billingFrequency",
+    "frequency",
+    "followupDelay",
+    "agreementLength",
+    "preferredTech",
+    "preferredDays",
+    "preferredStart",
+    "preferredEnd",
+    "sourceID",
+    "regionID",
+    "renewalFrequency",
+    "renewalDate",
+    "customDate",
+    "customScheduleID",
+    "nextBillingDate",
+    "duration",
+    "soldBy",
+    "soldBy2",
+    "soldBy3",
+    "serviceCharge",
+    "addons",
+    "initialCharge",
+    "initialAddons",
+    "subscriptionID",
+    "onHold"
+   ],
+   "getInitialAddOns": [
+    "subscriptionID"
+   ],
+   "createInitialAddOn": [
+    "subscriptionID",
+    "productID",
+    "serviceID",
+    "amount",
+    "quantity",
+    "taxable",
+    "creditTo",
+    "description"
+   ],
+   "updateInitialAddOn": [
+    "subscriptionID",
+    "productID",
+    "serviceID",
+    "amount",
+    "quantity",
+    "taxable",
+    "creditTo",
+    "description",
+    "addOnID"
+   ],
+   "deleteInitialAddOn": [
+    "subscriptionID",
+    "addOnID"
+   ],
+   "setInitialAddOns": [
+    "subscriptionID",
+    "addons"
+   ],
+   "updateLeadStage": [
+    "subscriptionID",
+    "subscriptionLink",
+    "stageID",
+    "status",
+    "lostReason"
+   ],
+   "delete": [
+    "subscriptionID"
+   ]
+  },
+  "kbPages": [
+   "creating-a-lead-via-api",
+   "subscriptions-create-initial-add-on",
+   "subscriptions-create",
+   "subscriptions-delete-initial-add-on",
+   "subscriptions-delete",
+   "subscriptions-get-data",
+   "subscriptions-get-initial-add-ons",
+   "subscriptions-search-list",
+   "subscriptions-set-initial-add-ons",
+   "subscriptions-update-initial-add-on",
+   "subscriptions-update-lead-stage",
+   "subscriptions-update",
+   "subscriptions"
+  ]
+ },
+ "task": {
+  "pk": "taskID",
+  "idsKey": "taskIDs",
+  "getParam": "taskIDs",
+  "plural": "tasks",
+  "fields": {
+   "taskID": "int",
+   "taskIDs": "int",
+   "officeID": "int",
+   "customerID": "int",
+   "assignedTo": "int",
+   "completedBy": "int",
+   "type": "int",
+   "dueDate": "string",
+   "dateAdded": "string",
+   "category": "int",
+   "categoryDescription": "int",
+   "task": "string",
+   "completionNotes": "string",
+   "referenceID": "int",
+   "phone": "string",
+   "dateUpdated": "string",
+   "status": "string",
+   "addedBy": "int",
+   "dateCompleted": "datetime"
+  },
+  "actions": {
+   "search": [
+    "taskIDs",
+    "officeID",
+    "officeIDs",
+    "customerID",
+    "assignedTo",
+    "completedBy",
+    "type",
+    "dueDate",
+    "dateAdded",
+    "category",
+    "referenceID",
+    "phone",
+    "dateUpdated",
+    "status",
+    "includeData",
+    "addedBy"
+   ],
+   "get": [
+    "taskIDs"
+   ],
+   "[id]": [],
+   "create": [
+    "type",
+    "customerID",
+    "referenceID",
+    "phone",
+    "category",
+    "addedBy",
+    "assignedTo",
+    "dueDate",
+    "task",
+    "status",
+    "dateCompleted",
+    "completedBy",
+    "completionNotes"
+   ],
+   "update": [
+    "type",
+    "customerID",
+    "referenceID",
+    "phone",
+    "category",
+    "addedBy",
+    "assignedTo",
+    "dueDate",
+    "task",
+    "status",
+    "dateCompleted",
+    "completedBy",
+    "completionNotes",
+    "taskID"
+   ]
+  },
+  "kbPages": [
+   "tasks-create",
+   "tasks-get",
+   "tasks-search-list",
+   "tasks-update",
+   "tasks"
+  ]
+ },
+ "team": {
+  "pk": "teamID",
+  "idsKey": "teamIDs",
+  "getParam": "teamIDs",
+  "plural": "teams",
+  "fields": {
+   "teamID": "int",
+   "officeID": "int",
+   "name": "string",
+   "teamLeader": "int",
+   "employeeIDs": "int"
+  },
+  "actions": {
+   "search": [
+    "teamID",
+    "officeIDs",
+    "name",
+    "type",
+    "teamLeader",
+    "employeeIDs",
+    "includeData"
+   ],
+   "get": [
+    "teamIDs",
+    "teamID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "teams-get",
+   "teams-search-list",
+   "teams"
+  ]
+ },
+ "ticket": {
+  "pk": "ticketID",
+  "idsKey": "ticketIDs",
+  "getParam": "ticketIDs",
+  "plural": "tickets",
+  "fields": {
+   "ticketID": "int",
+   "customerID": "int",
+   "billToAccountID": "int",
+   "officeID": "int",
+   "dateCreated": "string",
+   "invoiceDate": "string",
+   "dateUpdated": "string",
+   "active": "int",
+   "subTotal": "decimal",
+   "taxAmount": "decimal",
+   "total": "decimal",
+   "serviceCharge": "decimal",
+   "serviceTaxable": "int",
+   "productionValue": "decimal",
+   "taxRate": "decimal",
+   "appointmentID": "int",
+   "balance": "decimal",
+   "subscriptionID": "int",
+   "autoGenerated": "int",
+   "autoGeneratedType": "string",
+   "renewalID": "int",
+   "serviceID": "int",
+   "items": "string",
+   "invoiceNumber": "string",
+   "templateType": "string",
+   "glNumber": "string",
+   "isCustomProduction": "int",
+   "createdBy": "int"
+  },
+  "actions": {
+   "search": [
+    "officeIDs",
+    "ticketIDs",
+    "status",
+    "customerIDs",
+    "recurringTemplateSubscriptionIDs",
+    "dateCreated",
+    "invoiceDate",
+    "dateUpdated",
+    "balance",
+    "subTotal",
+    "total",
+    "taxAmount",
+    "appointmentIDs",
+    "subscriptionIDs",
+    "templateType",
+    "includeData",
+    "isCustomProduction"
+   ],
+   "get": [
+    "ticketIDs",
+    "dataLink"
+   ],
+   "[id]": [],
+   "create": [
+    "customerID",
+    "subscriptionID",
+    "serviceID",
+    "serviceTaxable",
+    "date",
+    "billToAccountID",
+    "serviceCharge",
+    "additionalNotes",
+    "status",
+    "templateType",
+    "addons",
+    "productionValue"
+   ],
+   "update": [
+    "customerID",
+    "subscriptionID",
+    "serviceID",
+    "serviceTaxable",
+    "date",
+    "billToAccountID",
+    "serviceCharge",
+    "additionalNotes",
+    "status",
+    "templateType",
+    "addons",
+    "ticketID",
+    "bulkEntities",
+    "officeID",
+    "authenticationToken",
+    "authenticationKey",
+    "productionValue"
+   ],
+   "delete": [
+    "ticketID"
+   ],
+   "getAddOns": [
+    "ticketID"
+   ],
+   "createAddOn": [
+    "ticketID",
+    "description",
+    "quantity",
+    "amount",
+    "productID",
+    "serviceID",
+    "taxable",
+    "creditTo",
+    "unitID"
+   ],
+   "updateAddOn": [
+    "ticketID",
+    "description",
+    "quantity",
+    "amount",
+    "productID",
+    "serviceID",
+    "taxable",
+    "creditTo",
+    "unitID",
+    "itemID"
+   ],
+   "setAddOns": [
+    "ticketID",
+    "addons"
+   ],
+   "deleteAddOn": [
+    "ticketID",
+    "itemID"
+   ]
+  },
+  "kbPages": [
+   "bulk-operations-api",
+   "tickets-create-add-on",
+   "tickets-create",
+   "tickets-delete-add-on",
+   "tickets-delete",
+   "tickets-get-add-ons",
+   "tickets-get-data",
+   "tickets-search-list",
+   "tickets-set-add-ons",
+   "tickets-update-add-on",
+   "tickets-update",
+   "tickets"
+  ]
+ },
+ "ticketItem": {
+  "pk": "ticketItemID",
+  "idsKey": "ticketItemIDs",
+  "getParam": "ticketItemIDs",
+  "plural": "ticketItems",
+  "fields": {
+   "ticketItemID": "int",
+   "itemID": "int",
+   "ticketID": "int",
+   "officeID": "int",
+   "description": "string",
+   "quantity": "int",
+   "amount": "decimal",
+   "productID": "int",
+   "serviceID": "int",
+   "taxable": "int",
+   "creditTo": "int",
+   "unitID": "int",
+   "glNumber": "string",
+   "measurementSF": "int",
+   "measurementLF": "int",
+   "prepaymentAmount": "int",
+   "category": "string",
+   "code": "string",
+   "dateCreated": "datetime",
+   "dateUpdated": "datetime"
+  },
+  "actions": {
+   "get": [
+    "itemID"
+   ],
+   "search": [
+    "itemIDs",
+    "officeIDs",
+    "officeID",
+    "ticketID",
+    "ticketIDs",
+    "productID",
+    "serviceID",
+    "glNumber",
+    "creditTo",
+    "dateUpdated",
+    "dateCreated",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "ticket-items-get",
+   "ticket-items-search-list",
+   "ticket-items"
+  ]
+ },
+ "timeClock": {
+  "pk": "entryID",
+  "idsKey": "timeClockIDs",
+  "getParam": "entryIDs",
+  "plural": "timeClocks",
+  "fields": {
+   "entryID": "int",
+   "employeeID": "int",
+   "officeID": "int",
+   "timeIn": "string",
+   "timeOut": "string",
+   "clockCategoryID": "int",
+   "paid": "int"
+  },
+  "actions": {
+   "search": [
+    "entryIDs",
+    "timeClockIDs",
+    "officeIDs",
+    "employeeIDs",
+    "timeIn",
+    "timeOut",
+    "paid",
+    "includeData"
+   ],
+   "get": [
+    "entryIDs",
+    "entryID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "time-clocks-get",
+   "time-clocks-search-list",
+   "time-clocks"
+  ]
+ },
+ "timeClockCategory": {
+  "pk": "clockCategoryID",
+  "idsKey": "timeClockCategoryIDs",
+  "getParam": "clockCategoryIDs",
+  "plural": "timeClockCategories",
+  "fields": {
+   "clockCategoryID": "int",
+   "officeID": "int",
+   "visible": "int",
+   "allowOnClockIn": "int",
+   "systemReserved": "int",
+   "paid": "int",
+   "dateUpdated": "string",
+   "description": "int"
+  },
+  "actions": {
+   "search": [
+    "clockCategoryIDs",
+    "timeClockCategoryIDs",
+    "officeIDs",
+    "visible",
+    "allowOnClockIn",
+    "systemReserved",
+    "paid",
+    "dateUpdated",
+    "includeData"
+   ],
+   "get": [
+    "clockCategoryIDs",
+    "clockCategoryID"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "time-clock-categorys-get",
+   "time-clock-categorys-search-list",
+   "time-clock-categorys"
+  ]
+ },
+ "unit": {
+  "pk": "unitID",
+  "idsKey": "unitIDs",
+  "getParam": "unitIDs",
+  "plural": "units",
+  "fields": {
+   "unitID": "int",
+   "unitName": "string",
+   "building": "string",
+   "description": "string",
+   "customerID": "int"
+  },
+  "actions": {
+   "search": [
+    "unitIDs",
+    "officeIDs",
+    "customerIDs",
+    "includeData",
+    "dataLink"
+   ],
+   "get": [
+    "unitIDs",
+    "dataLink"
+   ],
+   "[id]": []
+  },
+  "kbPages": [
+   "units-get",
+   "units-search-list",
+   "units"
+  ]
+ },
+ "welcomeChecklist": {
+  "pk": "welcomeChecklistID",
+  "idsKey": "welcomeChecklistIDs",
+  "getParam": "welcomeChecklistIDs",
+  "plural": "welcomeChecklists",
+  "fields": {
+   "welcomeChecklistID": "int",
+   "appointmentID": "int",
+   "customerID": "int",
+   "officeID": "int",
+   "employeeID": "int",
+   "completionPercent": "int",
+   "timeCompleted": "datetime",
+   "dateUpdated": "datetime",
+   "notes": "string",
+   "notesOnInvoice": "string",
+   "spokeWith": "string",
+   "hasBabies": "int",
+   "hasPets": "int",
+   "hasGarden": "int",
+   "hasBirds": "int",
+   "hasFish": "int",
+   "hasPond": "int",
+   "followAlong": "int",
+   "checkName": "int",
+   "checkAddress": "int",
+   "checkEmail": "int",
+   "checkPhone": "int",
+   "confirmInitialPrice": "int",
+   "reviewServiceSchedule": "int",
+   "confirmFollowUp": "int",
+   "explainIncreasedActivity": "int",
+   "reviewPaymentOptions": "int",
+   "explainNormalPrice": "int",
+   "areMoving": "int",
+   "explain30DayNotice": "int",
+   "explainExterior": "int",
+   "explainReferral": "int",
+   "customerComments": "int",
+   "thankCustomer": "int",
+   "confirmAgreement": "int",
+   "reviewCalendar": "int",
+   "specialNotes": "int",
+   "scheduleTermite": "int",
+   "confirmSqft": "int",
+   "ongoingService": "int"
+  },
+  "actions": {
+   "get": [
+    "appointmentIDs"
+   ],
+   "search": [
+    "officeIDs",
+    "appointmentIDs",
+    "customerIDs",
+    "dateUpdatedStart",
+    "dateUpdatedEnd",
+    "includeData"
+   ]
+  },
+  "kbPages": [
+   "welcome-checklists-get",
+   "welcome-checklists-search-list",
+   "welcome-checklists"
+  ]
+ }
+}
