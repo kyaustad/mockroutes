@@ -29,7 +29,7 @@ final class Config
 
     /**
      * Docs say every request must be POST, but GET with query-string params is
-     * accepted by production (ai-backend synced with GET for its whole life).
+     * accepted by production, and many integrations use GET.
      * Set MOCK_REJECT_GET=1 to follow the docs literally.
      */
     public static function rejectGet(): bool

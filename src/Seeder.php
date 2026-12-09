@@ -307,7 +307,7 @@ final class Seeder
                 $t = self::pick($teamIDs);
                 $e['teamIDs'] = [$t];
                 $e['primaryTeam'] = $t;
-            } elseif ($roll <= 85) {    // on a team but primaryTeam "0" (ai-backend falls back to teamIDs[0])
+            } elseif ($roll <= 85) {    // on a team but primaryTeam "0" (clients must fall back to teamIDs[0])
                 $e['teamIDs'] = [self::pick($teamIDs)];
             } elseif ($roll <= 90 && $officeID === 1) { // roaming / global team member
                 $e['teamIDs'] = [1];

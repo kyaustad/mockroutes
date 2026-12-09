@@ -10,7 +10,7 @@ namespace Mock;
  *   {"operator": ">", "value": ...}
  * with operators = != > < >= <= IN, NOT IN, BETWEEN, LIKE, STARTSWITH, ENDSWITH, CONTAINS.
  * Values may arrive as JSON (body), as a JSON string inside a query-string param
- * (what ai-backend sends: dateUpdated=%7B%22operator%22...), as a PHP array
+ * (e.g. dateUpdated=%7B%22operator%22...), as a PHP array
  * (officeIDs[]=1&officeIDs[]=2), or as a comma list for ID params (officeIDs=1,2).
  *
  * Unrecognized params are not rejected: they go to ignoredParams and filter nothing.

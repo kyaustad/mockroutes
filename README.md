@@ -4,9 +4,8 @@ A local mock of the **FieldRoutes (PestRoutes) API** — PHP 8.3 + SQLite, no fr
 dependencies. Point any FieldRoutes integration at it instead of a real company subdomain
 and develop without a real API key (which FieldRoutes only issues through a support ticket).
 
-It is built from FieldRoutes' own documentation (cached in `reference/`) and the behavior the
-production `ai-backend` sync jobs depended on, and it reproduces the API's quirks
-on purpose: string-typed values, Pacific-time timestamps, `0000-00-00 00:00:00` dates,
+It is built from FieldRoutes' own documentation (cached in `reference/`) and behavior observed
+from the production API, and it reproduces the API's quirks on purpose: string-typed values, Pacific-time timestamps, `0000-00-00 00:00:00` dates,
 search/get limits, `ignoredParams`, negative `officeID` soft deletes, 401/403/429 semantics, and so on.
 
 Why PHP: FieldRoutes is a PHP/MySQL application. PDO, `json_encode` and `$_REQUEST`-style
@@ -54,12 +53,12 @@ curl.exe "http://localhost:8080/api/customer/search?authenticationKey=mock-key&a
 curl.exe -X POST http://localhost:8080/api/customer/get -H "authenticationKey: mock-key" -H "authenticationToken: mock-token" -H "Content-Type: application/json" -d "{\"customerIDs\":[10001,10002]}"
 ```
 
-### Pointing ai-backend at it
+### Pointing your integration at it
 
-Set the company's `domain` to `http://localhost:8080` (or `http://host.docker.internal:8080`
-from inside ai-backend's containers) and its key/token to one of the test keys below.
-`mock-unlimited-key` avoids the documented 60/min read limit during a full 365-day sync;
-`mock-key` keeps the real limits so you can watch the rate-limit handling work.
+Replace your FieldRoutes base URL (`https://{company}.pestroutes.com` / `.fieldroutes.com`) with
+`http://localhost:8080` (or `http://host.docker.internal:8080` from inside another container)
+and use one of the test keys below. `mock-unlimited-key` avoids the documented 60/min read limit
+during large syncs; `mock-key` keeps the real limits so you can exercise your rate-limit handling.
 
 ---
 
@@ -83,21 +82,20 @@ All fake. Created on every seed/reset. Manage them with `/_mock/keys`.
 ## FieldRoutes behavior reproduced
 
 Sources: [KB] = `reference/kb/*.md` (FieldRoutes Knowledge Base, API 10.6, Oct 2026),
-[Swagger] = `reference/swagger.json`, [ai-backend] = observed by a production sync integration (`ai-backend`).
-Where ai-backend (last updated over a year ago) and the current docs disagree, **the docs win**
-and the difference is called out.
+[Swagger] = `reference/swagger.json`, [prod] = observed in production API responses.
+Where observed behavior and the current docs disagree, **the docs win** unless a toggle says otherwise.
 
 ### Requests
 - **URL**: `/api/{endpoint}/{action}` and `/api/{endpoint}/{id}`. No version segment:
   `/api/v1/...` → 404. [KB]
 - **Method**: docs say POST only. Production accepted **GET with a query string**
-  (ai-backend used nothing else), so GET works by default. `MOCK_REJECT_GET=1` follows the docs literally
+  (and many integrations rely on it), so GET works by default. `MOCK_REJECT_GET=1` follows the docs literally
   (non-POST → `success:false`, HTTP 200 unless `httpStatusCodes=1`).
 - **Params** from the query string and/or the body (JSON, form-urlencoded or XML), merged.
   Credentials go in headers (`authenticationKey`, `authenticationToken`) or params. [KB]
 - **Filter values** may be plain (`=`) or a query object `{"operator": "...", "value": ...}` with
   `= != > < >= <= IN, NOT IN, BETWEEN, LIKE, STARTSWITH, ENDSWITH, CONTAINS`. Inside a query string
-  that object is URL-encoded JSON (what ai-backend sends). Lists may be JSON arrays, `a,b,c`, or `x[]=`. [KB]
+  that object is URL-encoded JSON. Lists may be JSON arrays, `a,b,c`, or `x[]=`. [KB]
 - **Unknown params aren't rejected**: they show up in `ignoredParams` and filter nothing,
   so a typo silently returns *everything*. [KB]
 - **Name mismatches** [KB/Swagger]:
@@ -118,7 +116,7 @@ and the difference is called out.
   `requestAction`, `endpoint`, `success`, `processingTime` (`"12 milliseconds"`), `count`, the data,
   `propertyName`, `requestAPIKeyType` (`standard`/`global`), `ignoredParams`. [KB]
 - **Every value is a string** (`"customerID": "101"`, `"status": "1"`, `"balance": "12.50"`),
-  including array members (`"teamIDs": ["12"]`); `null` stays `null`. Search ID arrays are integers. [KB, ai-backend]
+  including array members (`"teamIDs": ["12"]`); `null` stays `null`. Search ID arrays are integers. [KB, prod]
 - **Pacific time everywhere** (`America/Los_Angeles`), exactly as stored, regardless of the office's
   `timeZone`. Empty datetimes are `"0000-00-00 00:00:00"` (dates `"0000-00-00"`). [KB]
 - `employee.dateUpdated` and `door.dateUpdated` are **dates** (no time). [KB]
@@ -131,7 +129,7 @@ and the difference is called out.
   `get` are dropped silently; `includeData` lists the rest in `{entity}IDsNoDataExported`. [KB]
 - **Rate limits** per key (or per key group, sharing summed limits), reads and writes separately,
   per minute and per Pacific day. Over the limit → **HTTP 429**, `"You have reached the maximum number
-  of read requests per minute..."` (ai-backend matches on that text). [KB, ai-backend]
+  of read requests per minute..."`. [KB, prod]
 
 ### Errors
 - Missing credentials → **401**; invalid/expired credentials or endpoint not allowed → **403**.
@@ -152,9 +150,9 @@ and the difference is called out.
 - **Soft deletes negate `officeID`** (office `5` → `-5`) on the customer and everything it owns.
   Those rows drop out of office-scoped searches but are still returned by `get` by ID. One customer
   per office is seeded deleted; delete more with `POST /_mock/customers/{id}/delete`. [KB]
-  > ai-backend difference: it only maps `officeID -1` to a "Trash Bin" office, which only matches
-  > deletions in office 1. Because deleted rows are excluded from office-scoped searches, its
-  > `dateUpdated` sync also never sees them.
+  > Integration gotchas: a deleted record's `officeID` is the *negated* office, not a fixed `-1`
+  > "Trash Bin" (they only coincide for office 1), and an office-scoped `dateUpdated` sync never
+  > sees deletions. Fetch known IDs with `get` to detect them.
 - `officeID -1` on teams, service types, cancellation reasons, etc. means **global** (all offices). [KB]
 - Computed like the real API: `statusText`, `activeText`, `initialStatusText`, `customer.subscriptionIDs`,
   `subscription.appointmentIDs` / `completedAppointmentIDs`, `team.employeeIDs` (sorted), billing fields
@@ -163,9 +161,9 @@ and the difference is called out.
   `customer.subscriptions` / `customerFlags` / `cancellationNotes` / `additionalContacts` / `portalLogin`.
   Flags accept `1` or `true`.
 - `subscription.initialStatus` is `null` with no initial appointment; `"0"` pending, `"1"` completed,
-  `"2"` no-show, `"-1"` cancelled. `billingFrequency` is occasionally `"CUSTOM"` (or `-1`). [KB, ai-backend]
+  `"2"` no-show, `"-1"` cancelled. `billingFrequency` is occasionally `"CUSTOM"` (or `-1`). [KB, prod]
 - Door `status` includes `-1` besides `0`–`5`. Some reps have `primaryTeam: "0"` with a non-empty
-  `teamIDs`; some employee names carry stray whitespace. [ai-backend]
+  `teamIDs`; some employee names carry stray whitespace. [prod]
 - Every write bumps `dateUpdated`, so incremental syncs pick it up. Freezing a subscription sets
   `dateCancelled`; completing/cancelling an appointment updates its subscription's `initialStatus`.
 
@@ -250,7 +248,7 @@ Behavior the docs describe in prose (aliases, value maps, computed fields) lives
 python tests/smoke_test.py http://127.0.0.1:8080
 ```
 
-Resets the database, then runs 62 end-to-end checks: ai-backend's exact request shapes plus
+Resets the database, then runs 62 end-to-end checks: typical sync-integration request shapes plus
 every behavior above.
 
 ## Layout

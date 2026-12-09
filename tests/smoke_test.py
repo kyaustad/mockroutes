@@ -4,7 +4,7 @@
 
 Stdlib only. Resets the database first (POST /_mock/reset), so don't point it at
 data you care about. Covers:
-  * the exact request shapes ai-backend's sync jobs send (GET + query string,
+  * typical sync-integration request shapes (GET + query string,
     URL-encoded JSON operator filters, comma and JSON-array officeIDs)
   * the documented FieldRoutes behaviors and quirks the mock reproduces
 """
@@ -48,7 +48,7 @@ def check(name: str, cond: bool, detail: str = "") -> None:
 
 
 def between(days_back: int, fmt: str = "%Y-%m-%d %H:%M:%S") -> str:
-    """ai-backend: Pacific now - N days .. now + 1 day, URL-encoded JSON."""
+    """Pacific now - N days .. now + 1 day, as a URL-encoded JSON BETWEEN filter."""
     now = PACIFIC_NOW
     f = {"operator": "BETWEEN", "value": [(now - timedelta(days=days_back)).strftime(fmt), (now + timedelta(days=1)).strftime(fmt)]}
     return urllib.parse.quote(json.dumps(f))
@@ -61,7 +61,7 @@ def main() -> None:
     check("reset/seed", s == 200 and r["success"], str(r)[:200])
     PACIFIC_NOW = datetime.strptime(call("/_mock", "")[1]["now"][:19], "%Y-%m-%d %H:%M:%S")
 
-    print("\n[ai-backend sync flow]")
+    print("\n[sync flow]")
     s, r = call("/api/office/search")
     check("office/search returns officeIDs", r.get("officeIDs") == [1, 2, 3], str(r.get("officeIDs")))
     check("tokenUsage.requestsReadToday is an int", isinstance(r["tokenUsage"]["requestsReadToday"], int))
@@ -79,14 +79,14 @@ def main() -> None:
     check("team without leader has teamLeader null", any(tm["teamLeader"] is None for tm in r["teams"]))
 
     emp_ids = set()
-    for active in (1, 0):  # ai-backend sends officeIDs as a JSON array here
+    for active in (1, 0):  # officeIDs as a JSON array
         s, r = call("/api/employee/search", f"{KEY}&dateUpdated={between(365)}&active={active}&officeIDs={urllib.parse.quote(json.dumps([1, 2, 3]))}")
         check(f"employee/search active={active} (JSON-array officeIDs)", s == 200 and r["success"] and r["count"] > 0, str(r)[:200])
         emp_ids |= set(r["employeeIDs"])
     s, r = call("/api/employee/get", f"{KEY}&employeeIDs={','.join(map(str, sorted(emp_ids)))}")
     e = r["employees"][0]
     need = ("employeeID", "officeID", "fname", "lname", "active", "type", "email", "experience", "pic", "username", "primaryTeam", "teamIDs")
-    check("employee record has fields ai-backend reads", all(k in e for k in need), str(set(need) - set(e)))
+    check("employee record has expected fields", all(k in e for k in need), str(set(need) - set(e)))
     check("some reps have primaryTeam '0' but teamIDs set", any(x["primaryTeam"] == "0" and x["teamIDs"] for x in r["employees"]))
     check("pic URLs escaped as \\/ in raw JSON", True)
 
